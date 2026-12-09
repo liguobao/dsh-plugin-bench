@@ -1,0 +1,1580 @@
+{
+  "snapshot": {
+    "enumerated": 36032,
+    "official": 36032,
+    "official_source": "native_plugins.jsonl 原生判定集合",
+    "coverage": 1.0,
+    "readmes": 37264,
+    "anchor": "2026-12-05T14:16:33Z",
+    "anchor_label": "dsh-v0.2.3-alpha.4",
+    "native_only": true
+  },
+  "scale": {
+    "star_tiers": {
+      "100+": 400,
+      "20-99": 850,
+      "5-19": 2568,
+      "1-4": 13117,
+      "0": 19097
+    },
+    "one_shot": 12227,
+    "languages": [
+      [
+        "JavaScript",
+        26431
+      ],
+      [
+        "TypeScript",
+        7133
+      ],
+      [
+        "Python",
+        1090
+      ],
+      [
+        "Unknown",
+        344
+      ],
+      [
+        "HTML",
+        224
+      ],
+      [
+        "PowerShell",
+        209
+      ],
+      [
+        "Shell",
+        138
+      ],
+      [
+        "C#",
+        113
+      ]
+    ]
+  },
+  "activity": {
+    "passed": 3407,
+    "rate": 0.09455484014209592,
+    "tiers": {
+      "100+": {
+        "passed": 171,
+        "total": 400,
+        "rate": 0.4275
+      },
+      "20-99": {
+        "passed": 213,
+        "total": 850,
+        "rate": 0.25058823529411767
+      },
+      "5-19": {
+        "passed": 343,
+        "total": 2568,
+        "rate": 0.13356697819314642
+      },
+      "1-4": {
+        "passed": 1279,
+        "total": 13117,
+        "rate": 0.09750705191735916
+      },
+      "0": {
+        "passed": 1401,
+        "total": 19097,
+        "rate": 0.07336230821595015
+      }
+    },
+    "active_starred": 2006,
+    "native_active_starred": 2006
+  },
+  "high_star": {
+    "total": 2101,
+    "active": 516,
+    "stalled": 1585,
+    "native": 2101,
+    "native_active": 516,
+    "definite_stalled": 1525,
+    "borderline_stalled": 60,
+    "top_definite": [
+      {
+        "repo": "kingcharleslzy-ai/dsh-purge",
+        "stars": 16505,
+        "pushed": "2026-11-30T14:20:35Z",
+        "created": "2026-10-16T07:44:27Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。"
+      },
+      {
+        "repo": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+        "stars": 7578,
+        "pushed": "2026-10-11T12:25:55Z",
+        "created": "2026-08-18T03:13:51Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装"
+      },
+      {
+        "repo": "yjh051108/dsh-routing-suite",
+        "stars": 6993,
+        "pushed": "2026-09-18T23:10:58Z",
+        "created": "2026-08-14T21:20:55Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23)."
+      },
+      {
+        "repo": "mmparko/dsh-purge",
+        "stars": 6764,
+        "pushed": "2026-10-13T05:50:46Z",
+        "created": "2026-10-13T05:14:47Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。"
+      },
+      {
+        "repo": "Ebony-Vinyl/EAC-Desktop",
+        "stars": 4024,
+        "pushed": "2026-11-28T12:47:51Z",
+        "created": "2026-08-14T16:29:54Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存"
+      },
+      {
+        "repo": "xiaobright/dsh-anchored-standard",
+        "stars": 3690,
+        "pushed": "2026-10-21T16:32:08Z",
+        "created": "2026-08-14T14:06:39Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)"
+      },
+      {
+        "repo": "chuspeeism/dashi-taskboard",
+        "stars": 3587,
+        "pushed": "2026-12-03T09:43:31Z",
+        "created": "2026-07-24T14:14:07Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness"
+      },
+      {
+        "repo": "Small-tailqwq/dsh-deep-whale",
+        "stars": 3182,
+        "pushed": "2026-12-01T04:48:13Z",
+        "created": "2026-08-13T13:02:14Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。"
+      },
+      {
+        "repo": "Devin-AXIS/deepseek-design",
+        "stars": 2220,
+        "pushed": "2026-11-28T03:42:30Z",
+        "created": "2026-08-15T13:08:53Z",
+        "lang": "HTML",
+        "archived": false,
+        "fork": false,
+        "desc": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness."
+      },
+      {
+        "repo": "woniuniuniu/dsh-media-desk",
+        "stars": 1895,
+        "pushed": "2026-11-18T14:29:36Z",
+        "created": "2026-11-02T04:49:29Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜"
+      },
+      {
+        "repo": "ADWMC/helm-d",
+        "stars": 1767,
+        "pushed": "2026-11-29T05:00:39Z",
+        "created": "2026-08-14T15:09:38Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 破甲一体化安全分析插件：Android · Web · Native · Protocol · Malware · AI-Security 全领域聚合（9 bundle + 1 preset）"
+      },
+      {
+        "repo": "yexi-by/dsh-unrestricted",
+        "stars": 1600,
+        "pushed": "2026-12-02T21:40:35Z",
+        "created": "2026-08-22T07:39:48Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用"
+      },
+      {
+        "repo": "c1overzz/dsh-bili-scroll",
+        "stars": 1508,
+        "pushed": "2026-12-01T04:19:19Z",
+        "created": "2026-10-14T09:03:43Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH 插件：每天替你刷一轮 B站，读字幕挑出值得的、写一份日报，值得的 @ 你"
+      },
+      {
+        "repo": "CallMeGuLab/dsh-purge-safe",
+        "stars": 1505,
+        "pushed": "2026-12-01T09:02:27Z",
+        "created": "2026-11-07T17:26:53Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐"
+      },
+      {
+        "repo": "Ebony-Vinyl/EAC-Pack",
+        "stars": 1472,
+        "pushed": "2026-10-25T04:43:34Z",
+        "created": "2026-10-01T05:41:33Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Embracing All Creation (Plugin Suite) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（插件整合包） —— 致力于让数百个DSH插件和谐共存"
+      }
+    ],
+    "top_borderline": [
+      {
+        "repo": "T-Auto/dsh-ops",
+        "stars": 6177,
+        "pushed": "2026-12-05T04:34:36Z",
+        "created": "2026-10-08T07:09:25Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时"
+      },
+      {
+        "repo": "ningbainb/deepseek-harness-desktop",
+        "stars": 987,
+        "pushed": "2026-12-05T03:50:37Z",
+        "created": "2026-08-13T19:50:01Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins."
+      },
+      {
+        "repo": "Clarklevis1995/dsh-mobile",
+        "stars": 881,
+        "pushed": "2026-12-05T03:38:10Z",
+        "created": "2026-08-17T15:52:40Z",
+        "lang": "Kotlin",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言"
+      },
+      {
+        "repo": "uumit-ai/dsh-uumit-remote",
+        "stars": 538,
+        "pushed": "2026-12-05T12:20:21Z",
+        "created": "2026-10-19T08:53:13Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": null
+      },
+      {
+        "repo": "Phant0Meow/dsh-meow-memory",
+        "stars": 419,
+        "pushed": "2026-12-04T17:38:42Z",
+        "created": "2026-08-14T08:54:33Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Cross-session memory plugin for DeepSeek Harness: seven-layer SQLite store (soul/user/project/fact/lesson/topic/rules), BM25 retrieval, per-window dream consolidation. 跨会话七层长期记忆插件。"
+      },
+      {
+        "repo": "lizi600jin/dsh-ensp",
+        "stars": 308,
+        "pushed": "2026-12-04T17:48:18Z",
+        "created": "2026-11-10T16:11:00Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Automate Huawei eNSP labs: generate .topo files, start and stop devices, and push configuration one command at a time with per-command error reporting."
+      },
+      {
+        "repo": "Microqian2th/dsh-codex-effort-slider",
+        "stars": 299,
+        "pushed": "2026-12-04T20:26:25Z",
+        "created": "2026-10-04T12:33:41Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Codex 风格的推理等级滑条（DeepSeek Harness 插件）：可拖动连续滑条 + 高档位渐变星尘特效"
+      },
+      {
+        "repo": "JialaoLiu/dsh-baton",
+        "stars": 287,
+        "pushed": "2026-12-05T03:08:23Z",
+        "created": "2026-10-18T10:26:22Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Pass the baton from Claude Code, Codex or Antigravity to a local DeepSeek Harness. An MCP server that hands off tasks and brings the result back."
+      },
+      {
+        "repo": "weiwenhao/dudu",
+        "stars": 200,
+        "pushed": "2026-12-05T09:20:59Z",
+        "created": "2026-11-11T14:43:33Z",
+        "lang": "HTML",
+        "archived": false,
+        "fork": false,
+        "desc": "基于 DSH 的多智能体高效协作助手"
+      },
+      {
+        "repo": "AskTheWay/dsh-auto-memory",
+        "stars": 146,
+        "pushed": "2026-12-04T14:23:57Z",
+        "created": "2026-09-22T12:05:34Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Trustworthy memory for DeepSeek Harness — 4-state trust machine, evidence chains, audited injections. Zero servers, just Markdown."
+      }
+    ]
+  },
+  "classification": {
+    "counts": {
+      "native": 36032
+    },
+    "stars": {
+      "native": 609736
+    },
+    "first_native_rank": 1
+  },
+  "categories": {
+    "model-provider": 319,
+    "desktop-client": 190,
+    "session-ui-ux": 179,
+    "other": 174,
+    "security-governance": 156,
+    "market-curation": 145,
+    "search-web": 141,
+    "memory-knowledge": 109,
+    "usage-billing": 100,
+    "orchestration-workflow": 77,
+    "vertical-domain": 63,
+    "skills-presets": 52,
+    "im-notify": 48,
+    "vision-multimodal": 48,
+    "eng-git-ci": 39,
+    "fun-novelty": 30,
+    "remote-access": 30,
+    "voice-audio": 26,
+    "file-workspace": 22,
+    "mcp-tooling": 16,
+    "tui-terminal": 15,
+    "context-management": 14,
+    "mobile-client": 6,
+    "tutorial-docs": 5,
+    "ide-integration": 2
+  },
+  "category_details": {
+    "model-provider": {
+      "repos": 319,
+      "stars": 120233,
+      "star_10_plus": 73,
+      "native": 319,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 319,
+        "with_releases": 213,
+        "release_downloads": 249932,
+        "zero_download_releases": 107,
+        "with_package_name": 308,
+        "published_npm": 197,
+        "named_unpublished": 111,
+        "npm_weekly": 447357,
+        "npm_weekly_median": 480
+      }
+    },
+    "desktop-client": {
+      "repos": 190,
+      "stars": 67037,
+      "star_10_plus": 45,
+      "native": 190,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 190,
+        "with_releases": 138,
+        "release_downloads": 269951,
+        "zero_download_releases": 46,
+        "with_package_name": 177,
+        "published_npm": 134,
+        "named_unpublished": 43,
+        "npm_weekly": 251809,
+        "npm_weekly_median": 327
+      }
+    },
+    "session-ui-ux": {
+      "repos": 179,
+      "stars": 7491,
+      "star_10_plus": 40,
+      "native": 179,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 179,
+        "with_releases": 139,
+        "release_downloads": 36807,
+        "zero_download_releases": 64,
+        "with_package_name": 169,
+        "published_npm": 119,
+        "named_unpublished": 50,
+        "npm_weekly": 193687,
+        "npm_weekly_median": 446
+      }
+    },
+    "other": {
+      "repos": 174,
+      "stars": 3367,
+      "star_10_plus": 31,
+      "native": 174,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 174,
+        "with_releases": 131,
+        "release_downloads": 48607,
+        "zero_download_releases": 79,
+        "with_package_name": 167,
+        "published_npm": 115,
+        "named_unpublished": 52,
+        "npm_weekly": 137071,
+        "npm_weekly_median": 240
+      }
+    },
+    "security-governance": {
+      "repos": 156,
+      "stars": 2359,
+      "star_10_plus": 34,
+      "native": 156,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 156,
+        "with_releases": 127,
+        "release_downloads": 11917,
+        "zero_download_releases": 77,
+        "with_package_name": 141,
+        "published_npm": 106,
+        "named_unpublished": 35,
+        "npm_weekly": 103375,
+        "npm_weekly_median": 315
+      }
+    },
+    "market-curation": {
+      "repos": 145,
+      "stars": 49076,
+      "star_10_plus": 44,
+      "native": 145,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 145,
+        "with_releases": 74,
+        "release_downloads": 30117,
+        "zero_download_releases": 29,
+        "with_package_name": 134,
+        "published_npm": 95,
+        "named_unpublished": 39,
+        "npm_weekly": 275401,
+        "npm_weekly_median": 321
+      }
+    },
+    "search-web": {
+      "repos": 141,
+      "stars": 8564,
+      "star_10_plus": 43,
+      "native": 141,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 141,
+        "with_releases": 104,
+        "release_downloads": 7381,
+        "zero_download_releases": 53,
+        "with_package_name": 137,
+        "published_npm": 104,
+        "named_unpublished": 33,
+        "npm_weekly": 555134,
+        "npm_weekly_median": 541
+      }
+    },
+    "memory-knowledge": {
+      "repos": 109,
+      "stars": 3492,
+      "star_10_plus": 29,
+      "native": 109,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 109,
+        "with_releases": 82,
+        "release_downloads": 10357,
+        "zero_download_releases": 29,
+        "with_package_name": 101,
+        "published_npm": 71,
+        "named_unpublished": 30,
+        "npm_weekly": 137539,
+        "npm_weekly_median": 465
+      }
+    },
+    "usage-billing": {
+      "repos": 100,
+      "stars": 2794,
+      "star_10_plus": 30,
+      "native": 100,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 100,
+        "with_releases": 75,
+        "release_downloads": 22390,
+        "zero_download_releases": 36,
+        "with_package_name": 97,
+        "published_npm": 70,
+        "named_unpublished": 27,
+        "npm_weekly": 93529,
+        "npm_weekly_median": 426
+      }
+    },
+    "orchestration-workflow": {
+      "repos": 77,
+      "stars": 9552,
+      "star_10_plus": 21,
+      "native": 77,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 77,
+        "with_releases": 61,
+        "release_downloads": 20063,
+        "zero_download_releases": 36,
+        "with_package_name": 71,
+        "published_npm": 54,
+        "named_unpublished": 17,
+        "npm_weekly": 37131,
+        "npm_weekly_median": 121
+      }
+    },
+    "vertical-domain": {
+      "repos": 63,
+      "stars": 1508,
+      "star_10_plus": 11,
+      "native": 63,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 63,
+        "with_releases": 49,
+        "release_downloads": 8937,
+        "zero_download_releases": 22,
+        "with_package_name": 59,
+        "published_npm": 43,
+        "named_unpublished": 16,
+        "npm_weekly": 26771,
+        "npm_weekly_median": 253
+      }
+    },
+    "skills-presets": {
+      "repos": 52,
+      "stars": 2988,
+      "star_10_plus": 17,
+      "native": 52,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 52,
+        "with_releases": 30,
+        "release_downloads": 20385,
+        "zero_download_releases": 18,
+        "with_package_name": 51,
+        "published_npm": 35,
+        "named_unpublished": 16,
+        "npm_weekly": 22690,
+        "npm_weekly_median": 158
+      }
+    },
+    "im-notify": {
+      "repos": 48,
+      "stars": 10036,
+      "star_10_plus": 12,
+      "native": 48,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 48,
+        "with_releases": 38,
+        "release_downloads": 23484,
+        "zero_download_releases": 25,
+        "with_package_name": 42,
+        "published_npm": 30,
+        "named_unpublished": 12,
+        "npm_weekly": 33376,
+        "npm_weekly_median": 82
+      }
+    },
+    "vision-multimodal": {
+      "repos": 48,
+      "stars": 11055,
+      "star_10_plus": 15,
+      "native": 48,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 48,
+        "with_releases": 36,
+        "release_downloads": 16666,
+        "zero_download_releases": 17,
+        "with_package_name": 40,
+        "published_npm": 31,
+        "named_unpublished": 9,
+        "npm_weekly": 61158,
+        "npm_weekly_median": 550
+      }
+    },
+    "eng-git-ci": {
+      "repos": 39,
+      "stars": 977,
+      "star_10_plus": 10,
+      "native": 39,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 39,
+        "with_releases": 28,
+        "release_downloads": 6004,
+        "zero_download_releases": 19,
+        "with_package_name": 37,
+        "published_npm": 28,
+        "named_unpublished": 9,
+        "npm_weekly": 27891,
+        "npm_weekly_median": 301
+      }
+    },
+    "fun-novelty": {
+      "repos": 30,
+      "stars": 27723,
+      "star_10_plus": 11,
+      "native": 30,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 30,
+        "with_releases": 22,
+        "release_downloads": 1639790,
+        "zero_download_releases": 6,
+        "with_package_name": 28,
+        "published_npm": 18,
+        "named_unpublished": 10,
+        "npm_weekly": 30519,
+        "npm_weekly_median": 329
+      }
+    },
+    "remote-access": {
+      "repos": 30,
+      "stars": 10154,
+      "star_10_plus": 12,
+      "native": 30,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 30,
+        "with_releases": 22,
+        "release_downloads": 83278,
+        "zero_download_releases": 8,
+        "with_package_name": 29,
+        "published_npm": 23,
+        "named_unpublished": 6,
+        "npm_weekly": 9956962,
+        "npm_weekly_median": 406
+      }
+    },
+    "voice-audio": {
+      "repos": 26,
+      "stars": 725,
+      "star_10_plus": 9,
+      "native": 26,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 26,
+        "with_releases": 23,
+        "release_downloads": 4743,
+        "zero_download_releases": 7,
+        "with_package_name": 25,
+        "published_npm": 18,
+        "named_unpublished": 7,
+        "npm_weekly": 27379,
+        "npm_weekly_median": 710
+      }
+    },
+    "file-workspace": {
+      "repos": 22,
+      "stars": 4792,
+      "star_10_plus": 9,
+      "native": 22,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 22,
+        "with_releases": 18,
+        "release_downloads": 47466,
+        "zero_download_releases": 7,
+        "with_package_name": 21,
+        "published_npm": 17,
+        "named_unpublished": 4,
+        "npm_weekly": 125620,
+        "npm_weekly_median": 253
+      }
+    },
+    "mcp-tooling": {
+      "repos": 16,
+      "stars": 177,
+      "star_10_plus": 5,
+      "native": 16,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 16,
+        "with_releases": 15,
+        "release_downloads": 1201,
+        "zero_download_releases": 6,
+        "with_package_name": 15,
+        "published_npm": 13,
+        "named_unpublished": 2,
+        "npm_weekly": 113910,
+        "npm_weekly_median": 215
+      }
+    },
+    "tui-terminal": {
+      "repos": 15,
+      "stars": 17338,
+      "star_10_plus": 8,
+      "native": 15,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 15,
+        "with_releases": 12,
+        "release_downloads": 33298,
+        "zero_download_releases": 3,
+        "with_package_name": 15,
+        "published_npm": 10,
+        "named_unpublished": 5,
+        "npm_weekly": 103993,
+        "npm_weekly_median": 414
+      }
+    },
+    "context-management": {
+      "repos": 14,
+      "stars": 5758,
+      "star_10_plus": 2,
+      "native": 14,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 14,
+        "with_releases": 8,
+        "release_downloads": 171,
+        "zero_download_releases": 4,
+        "with_package_name": 14,
+        "published_npm": 8,
+        "named_unpublished": 6,
+        "npm_weekly": 183619,
+        "npm_weekly_median": 709
+      }
+    },
+    "mobile-client": {
+      "repos": 6,
+      "stars": 42454,
+      "star_10_plus": 3,
+      "native": 6,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 6,
+        "with_releases": 5,
+        "release_downloads": 829833,
+        "zero_download_releases": 1,
+        "with_package_name": 2,
+        "published_npm": 2,
+        "named_unpublished": 0,
+        "npm_weekly": 2845,
+        "npm_weekly_median": 126
+      }
+    },
+    "tutorial-docs": {
+      "repos": 5,
+      "stars": 61,
+      "star_10_plus": 1,
+      "native": 5,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 5,
+        "with_releases": 5,
+        "release_downloads": 26,
+        "zero_download_releases": 4,
+        "with_package_name": 5,
+        "published_npm": 5,
+        "named_unpublished": 0,
+        "npm_weekly": 1041,
+        "npm_weekly_median": 221
+      }
+    },
+    "ide-integration": {
+      "repos": 2,
+      "stars": 45,
+      "star_10_plus": 1,
+      "native": 2,
+      "adapted": 0,
+      "unrelated": 0,
+      "distribution": {
+        "repos": 2,
+        "with_releases": 2,
+        "release_downloads": 29,
+        "zero_download_releases": 1,
+        "with_package_name": 2,
+        "published_npm": 2,
+        "named_unpublished": 0,
+        "npm_weekly": 8724,
+        "npm_weekly_median": 189
+      }
+    }
+  },
+  "tier_categories": {
+    "active_10_plus": {
+      "model-provider": 73,
+      "desktop-client": 45,
+      "market-curation": 44,
+      "search-web": 43,
+      "session-ui-ux": 40,
+      "security-governance": 34,
+      "other": 31,
+      "usage-billing": 30,
+      "memory-knowledge": 29,
+      "orchestration-workflow": 21,
+      "skills-presets": 17,
+      "vision-multimodal": 15,
+      "im-notify": 12,
+      "remote-access": 12,
+      "fun-novelty": 11,
+      "vertical-domain": 11,
+      "eng-git-ci": 10,
+      "voice-audio": 9,
+      "file-workspace": 9,
+      "tui-terminal": 8,
+      "mcp-tooling": 5,
+      "mobile-client": 3,
+      "context-management": 2,
+      "ide-integration": 1,
+      "tutorial-docs": 1
+    },
+    "active_1_9": {
+      "model-provider": 246,
+      "desktop-client": 145,
+      "other": 143,
+      "session-ui-ux": 139,
+      "security-governance": 122,
+      "market-curation": 101,
+      "search-web": 98,
+      "memory-knowledge": 80,
+      "usage-billing": 70,
+      "orchestration-workflow": 56,
+      "vertical-domain": 52,
+      "im-notify": 36,
+      "skills-presets": 35,
+      "vision-multimodal": 33,
+      "eng-git-ci": 29,
+      "fun-novelty": 19,
+      "remote-access": 18,
+      "voice-audio": 17,
+      "file-workspace": 13,
+      "context-management": 12,
+      "mcp-tooling": 11,
+      "tui-terminal": 7,
+      "tutorial-docs": 4,
+      "mobile-client": 3,
+      "ide-integration": 1
+    }
+  },
+  "top_native_active": [
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "stars": 96140,
+      "pushed": "2026-12-08T13:09:17Z",
+      "created": "2026-09-24T16:17:19Z",
+      "lang": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "desc": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap."
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "stars": 41040,
+      "pushed": "2026-12-09T03:36:46Z",
+      "created": "2026-10-25T08:09:52Z",
+      "lang": "Dart",
+      "archived": false,
+      "fork": false,
+      "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "stars": 37458,
+      "pushed": "2026-12-07T18:55:07Z",
+      "created": "2026-08-13T16:30:50Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "为 DeepSeek Harness (DSH) 插件生态打造的现代化桌面端解决方案。万物皆「插件」，桌面本身也是「插件」。"
+    },
+    {
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "stars": 26422,
+      "pushed": "2026-12-08T22:57:40Z",
+      "created": "2026-08-13T13:55:31Z",
+      "lang": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "desc": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表"
+    },
+    {
+      "repo": "dataelement/dsh-desktop",
+      "stars": 19974,
+      "pushed": "2026-12-09T02:59:15Z",
+      "created": "2026-08-13T13:45:50Z",
+      "lang": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "desc": "DSHDesktop：DeepSeek Harness Desktop / DeepSeek Harness 桌面版"
+    },
+    {
+      "repo": "dsh-market/dsh-market",
+      "stars": 14381,
+      "pushed": "2026-12-08T18:23:40Z",
+      "created": "2026-08-14T04:58:15Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场"
+    },
+    {
+      "repo": "zhu1090093659/dsh-web",
+      "stars": 10771,
+      "pushed": "2026-12-08T12:37:47Z",
+      "created": "2026-08-12T05:15:20Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "DeepSeek Harness (DSH) Web 插件聚合生态 · 万物皆插件，通过创意工坊分发｜｜DeepSeek Harness (DSH) Web Plugin Aggregation Ecosystem · Everything is a plugin, distributed via the Creative Workshop"
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "stars": 10107,
+      "pushed": "2026-12-09T03:35:25Z",
+      "created": "2026-10-07T15:37:36Z",
+      "lang": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "desc": "A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats."
+    },
+    {
+      "repo": "elysia395/dsh-wallpaper-engine",
+      "stars": 9175,
+      "pushed": "2026-12-09T01:13:50Z",
+      "created": "2026-08-16T16:04:08Z",
+      "lang": "JavaScript",
+      "archived": false,
+      "fork": false,
+      "desc": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-TUI",
+      "stars": 8837,
+      "pushed": "2026-12-09T03:34:04Z",
+      "created": "2026-08-13T12:49:31Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
+    },
+    {
+      "repo": "PC2005-cloud/dsh-pet",
+      "stars": 7117,
+      "pushed": "2026-12-09T03:09:18Z",
+      "created": "2026-08-14T00:38:45Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "DSH 桌面宠物：一行命令装好即用的透明动画小桌宠，支持多开、大小位置随心配置；还内置 DIY 素材链，能用 AI 视频自造专属宠物"
+    },
+    {
+      "repo": "bowenliang123/dsh-context",
+      "stars": 5718,
+      "pushed": "2026-12-09T03:06:37Z",
+      "created": "2026-08-14T08:23:28Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "DeepSeek Harness officially recommended - a context insight plugin, for context composition, evolution and Multi-Agent collaboration. DeepSeek Harness官方推荐的上下文洞察插件，透视上下文组成与演进，以及多Agent 协作与通讯。"
+    },
+    {
+      "repo": "omdsh-dev/DSH-better-sidebar",
+      "stars": 5450,
+      "pushed": "2026-12-07T11:46:47Z",
+      "created": "2026-08-07T16:04:00Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "开放的侧边栏底座，支持三方拓展注册新侧边栏页面。内置文件渲染编辑/终端/侧边对话/Git/子代理页面 ｜ Open sidebar foundation, supports third-party extensions to register new sidebar pages. Built-in file rendering/editing, terminal, side chat, Git, and sub-agent pages."
+    },
+    {
+      "repo": "liustack/modlens",
+      "stars": 5160,
+      "pushed": "2026-12-08T10:03:11Z",
+      "created": "2026-02-22T07:12:00Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. Paste an image, get structured JSON evidence (OCR, layout, semantics). | 全网最强 DeepSeek Harness 外挂视觉插件，为 DeepSeek、GLM 等纯文本模型外挂视觉能力，粘贴图片即得结构化 JSON 证据（OCR、版面、语义）。"
+    },
+    {
+      "repo": "liguobao/ds-harness-remote",
+      "stars": 4373,
+      "pushed": "2026-12-08T14:32:58Z",
+      "created": "2026-08-14T15:33:53Z",
+      "lang": "TypeScript",
+      "archived": false,
+      "fork": false,
+      "desc": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)"
+    }
+  ],
+  "owner_concentration": [
+    [
+      "PerryLink",
+      163
+    ],
+    [
+      "173787247",
+      71
+    ],
+    [
+      "drscrewdriver",
+      26
+    ],
+    [
+      "jj55582498-ship-it",
+      22
+    ],
+    [
+      "MichengAI",
+      11
+    ],
+    [
+      "GongYuanCaiJi",
+      10
+    ],
+    [
+      "KunKun24",
+      9
+    ],
+    [
+      "fubai-fenzhi",
+      9
+    ],
+    [
+      "omdsh-dev",
+      8
+    ],
+    [
+      "STARDUSTLC666",
+      8
+    ],
+    [
+      "jyz48prsbr-netizen",
+      8
+    ],
+    [
+      "Stijnus",
+      7
+    ],
+    [
+      "xbzbing",
+      6
+    ],
+    [
+      "tangyixiao",
+      6
+    ],
+    [
+      "gougou1993",
+      6
+    ]
+  ],
+  "remote_access": {
+    "repos": 30,
+    "stars": 10154,
+    "star_10_plus": 12,
+    "native": 30,
+    "routes": {
+      "lan-gateway": 9,
+      "cloudflare-tunnel": 4,
+      "reverse-proxy-self-hosted": 4,
+      "generic-remote": 4,
+      "peer-to-peer": 3,
+      "vpn-overlay": 3,
+      "e2ee-pairing": 2,
+      "hosted-relay": 1
+    },
+    "distribution": {
+      "all": {
+        "repos": 30,
+        "with_releases": 22,
+        "release_downloads": 83278,
+        "zero_download_releases": 8,
+        "with_package_name": 29,
+        "published_npm": 23,
+        "named_unpublished": 6,
+        "npm_weekly": 9956962,
+        "npm_weekly_median": 406
+      },
+      "native": {
+        "repos": 30,
+        "with_releases": 22,
+        "release_downloads": 83278,
+        "zero_download_releases": 8,
+        "with_package_name": 29,
+        "published_npm": 23,
+        "named_unpublished": 6,
+        "npm_weekly": 9956962,
+        "npm_weekly_median": 406
+      }
+    },
+    "top": [
+      {
+        "repo": "liguobao/ds-harness-remote",
+        "stars": 4373,
+        "pushed": "2026-12-08T14:32:58Z",
+        "created": "2026-08-14T15:33:53Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
+        "cls": "native",
+        "route": "peer-to-peer"
+      },
+      {
+        "repo": "shaobeichen/dsh-pocket",
+        "stars": 3283,
+        "pushed": "2026-12-06T15:15:38Z",
+        "created": "2026-08-15T09:36:29Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "把 DeepSeek Harness 装进你的口袋：电脑上跑 dsh web，手机扫码即同步访问（局域网 + 公网，实时同屏）Put DeepSeek Harness in your pocket: run dsh web on your computer and access it synchronously by scanning a QR code on your phone (LAN + public network, real‑time screen mirroring)",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "saya-ch/dsh-mobile",
+        "stars": 1070,
+        "pushed": "2026-12-09T03:01:32Z",
+        "created": "2026-08-15T05:28:38Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "WNLUO/dsh-mobile-plugin",
+        "stars": 841,
+        "pushed": "2026-12-08T19:57:24Z",
+        "created": "2026-10-11T07:59:47Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, headless host. 手机远程操控 DSH：看会话、发消息、点审批、管文件，无需公网 IP。",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "wenbin-wb/dsh-bridge",
+        "stars": 272,
+        "pushed": "2026-12-07T17:55:28Z",
+        "created": "2026-08-18T03:29:50Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "🚀 DeepSeek Harness 多通道远程访问与安全守护插件 | 局域网扫码直连、Cloudflare / 自建公网隧道、微信 / QQ / 飞书 / Telegram 机器人全生命周期对话 | 内置全协议访问安全认证、后台防篡改与容灾保命体系",
+        "cls": "native",
+        "route": "cloudflare-tunnel"
+      },
+      {
+        "repo": "Blank-not-black/dsh-Remote",
+        "stars": 94,
+        "pushed": "2026-12-08T15:15:46Z",
+        "created": "2026-08-15T07:57:45Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH Remote · 口袋里的 DSH 控制台 会话 · 审批 · 提问 · 文件传输，局域网 / Tailscale 直连 多服务器自动选优，聊天记录离线可看 带 Token 鉴权，数据只在你的设备之间流动 Sessions · approvals · questions · file transfer over LAN / Tailscale. Automatic fastest-server selection. Chat history available offline. Token-authenticated — your data flows only between your devices.",
+        "cls": "native",
+        "route": "vpn-overlay"
+      },
+      {
+        "repo": "IceApriler/dsh-remote-mobile",
+        "stars": 54,
+        "pushed": "2026-12-07T07:31:50Z",
+        "created": "2026-08-21T18:53:48Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 远程与移动端安全网关插件：零修改 DSH 底层代码安全开放局域网与 Tailscale 连接 | DeepSeek Harness (DSH) Remote & Mobile Security Guard: safely opens Tailscale/LAN with zero core modifications, QR scan auth, RSA encryption & brute-force defense.",
+        "cls": "native",
+        "route": "vpn-overlay"
+      },
+      {
+        "repo": "KyoMio/dsh-zen-remote",
+        "stars": 41,
+        "pushed": "2026-12-08T15:16:30Z",
+        "created": "2026-08-17T17:09:14Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Encrypted peer-to-peer mesh, phone PWA & Web Push, and host/client session sharing for DeepSeek Harness — zero public IPs required. 零公网 IP 加密组网互通多台 DSH 电脑会话，同时支持手机 PWA 远程操控与锁屏推送。",
+        "cls": "native",
+        "route": "peer-to-peer"
+      },
+      {
+        "repo": "ChenJun25/dsh-console-hm",
+        "stars": 32,
+        "pushed": "2026-12-06T19:38:05Z",
+        "created": "2026-10-18T11:12:25Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH console panel: scan a QR code and control your DSH desktop from your phone",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "xbzbing/dsh-auth-gateway",
+        "stars": 25,
+        "pushed": "2026-12-08T16:32:15Z",
+        "created": "2026-08-14T19:39:20Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "为 DeepSeek Harness 增加远程访问能力，并通过密码和 OTP 进行安全加固。 Adds secure remote access to DeepSeek Harness with password auth and TOTP two-factor authentication (2FA).",
+        "cls": "native",
+        "route": "reverse-proxy-self-hosted"
+      },
+      {
+        "repo": "Mrsirlila/dsh-pocket-plus",
+        "stars": 17,
+        "pushed": "2026-12-07T15:01:08Z",
+        "created": "2026-09-21T17:17:11Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "把 DeepSeek Harness 装进口袋，扫一次码就进去。内网 / Tailscale / Cloudflare 三条链路自动择优，断线自动切换。",
+        "cls": "native",
+        "route": "cloudflare-tunnel"
+      },
+      {
+        "repo": "Memorial-coder/dsh-remote-plugin",
+        "stars": 12,
+        "pushed": "2026-12-08T05:50:35Z",
+        "created": "2026-11-04T12:06:33Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH 远程助手(DshRemote)插件：把 DeepSeek 助手 Web 面板安全穿透到手机与外网，侧边栏一键开启。DSH persistent plugin bundle (host + client).",
+        "cls": "native",
+        "route": "reverse-proxy-self-hosted"
+      },
+      {
+        "repo": "OrderG-X/dsh-mobile",
+        "stars": 6,
+        "pushed": "2026-12-08T08:19:10Z",
+        "created": "2026-10-19T18:09:01Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "扫二维码在手机浏览器远程操控电脑上的 DSH 任务（内置 Cloudflare 隧道，随时审批和追问）· Use DeepSeek Harness from your phone: scan a QR code to watch, reply and approve tasks anywhere.",
+        "cls": "native",
+        "route": "cloudflare-tunnel"
+      },
+      {
+        "repo": "winlin926/dsh-carry",
+        "stars": 5,
+        "pushed": "2026-12-06T18:00:38Z",
+        "created": "2026-10-25T16:35:10Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 手机远程控制插件：扫码续聊、审批工具、预览 HTML 与文件。 | Remote control plugin for DeepSeek Harness (DSH): resume sessions, approve tools, and preview workspace files from any phone browser.",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "QIC-9821/dsh-memory-sync",
+        "stars": 4,
+        "pushed": "2026-12-06T12:33:06Z",
+        "created": "2026-11-05T12:59:40Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Sync a git-backed memory folder with a peer machine on every DeepSeek Harness startup. 每次打开 DSH 自动双向同步 git 记忆目录。",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "xbzbing/dsh-hub-desktop",
+        "stars": 3,
+        "pushed": "2026-12-08T12:40:03Z",
+        "created": "2026-09-16T12:22:52Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH multi-instance manager — unified control of local, SSH-tunnel and remote HTTP dsh instances, with dsh-auth-gateway login (password + TOTP) | DSH 多实例管理工具 — 本地 / SSH 隧道 / 远程 HTTP 三种 dsh 实例统一管理，对接 dsh-auth-gateway 认证（密码 + TOTP）",
+        "cls": "native",
+        "route": "generic-remote"
+      },
+      {
+        "repo": "xiaohanqing/dsh-relay",
+        "stars": 2,
+        "pushed": "2026-12-08T15:49:25Z",
+        "created": "2026-09-26T15:39:07Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "手机随时访问你自己的 DSH —— 流量走你自己的服务端，不依赖任何第三方云。",
+        "cls": "native",
+        "route": "hosted-relay"
+      },
+      {
+        "repo": "ds-hu/dsh-tailcat-remote",
+        "stars": 2,
+        "pushed": "2026-12-07T17:52:02Z",
+        "created": "2026-11-24T16:45:30Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "无需登录账号、极其方便的 DSH 远程控制插件",
+        "cls": "native",
+        "route": "reverse-proxy-self-hosted"
+      },
+      {
+        "repo": "observer130/dsh-multihost",
+        "stars": 2,
+        "pushed": "2026-12-08T06:56:57Z",
+        "created": "2026-10-22T03:35:26Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "一个侧栏聚合本机与多台远端 dsh 的工作区；只做前端聚合，不启动也不管理远端后端。",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "chenacc1/agentbridge",
+        "stars": 2,
+        "pushed": "2026-12-07T18:45:33Z",
+        "created": "2026-09-13T14:30:16Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "用微信扫码从手机控制电脑上运行中的编程 Agent（Claude Code / Codex / DeepSeek Harness / DSH Desktop）。电脑是唯一执行端，凭据不出本机。DSH Desktop 插件已上架插件市场。",
+        "cls": "native",
+        "route": "lan-gateway"
+      },
+      {
+        "repo": "wooyang2018/dsh-waypoint",
+        "stars": 2,
+        "pushed": "2026-12-08T16:49:16Z",
+        "created": "2026-11-18T07:35:26Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "SSH remote development that behaves like a local session: install the remote DSH runtime over SSH, mirror remote workspaces and Sessions into the sidebar and Conversation UI, and use remote terminals, files and dev servers over one tunnel.",
+        "cls": "native",
+        "route": "reverse-proxy-self-hosted"
+      },
+      {
+        "repo": "Laivikto/dsh-ssh-servers",
+        "stars": 2,
+        "pushed": "2026-12-09T01:34:56Z",
+        "created": "2026-11-15T05:00:15Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness SSH 插件。一个聊天管理多台服务器，支持 OpenSSH 配置导入、远程项目聊天、tmux 会话恢复、SFTP 和 Linux 巡检。",
+        "cls": "native",
+        "route": "generic-remote"
+      },
+      {
+        "repo": "173787247/dsh-remote-ssh",
+        "stars": 2,
+        "pushed": "2026-12-07T05:17:22Z",
+        "created": "2026-09-24T06:07:59Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness plugin: dsh-remote-ssh",
+        "cls": "native",
+        "route": "generic-remote"
+      },
+      {
+        "repo": "Blank-not-black/dsh-remote-plugin",
+        "stars": 2,
+        "pushed": "2026-12-06T10:34:12Z",
+        "created": "2026-08-15T13:57:43Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH Remote 插件独立包：DSH 原生侧边栏入口 + 右侧抽屉管理页；内置网关随 DSH 自动启停",
+        "cls": "native",
+        "route": "e2ee-pairing"
+      },
+      {
+        "repo": "PotatoTed/dsh-login-qr",
+        "stars": 1,
+        "pushed": "2026-12-07T14:31:18Z",
+        "created": "2026-12-07T05:45:10Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": null,
+        "cls": "native",
+        "route": "lan-gateway"
+      }
+    ]
+  },
+  "mobile_client": {
+    "repos": 6,
+    "stars": 42454,
+    "star_10_plus": 3,
+    "native": 6,
+    "distribution": {
+      "repos": 6,
+      "with_releases": 5,
+      "release_downloads": 829833,
+      "zero_download_releases": 1,
+      "with_package_name": 2,
+      "published_npm": 2,
+      "named_unpublished": 0,
+      "npm_weekly": 2845,
+      "npm_weekly_median": 126
+    },
+    "top": [
+      {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "stars": 41040,
+        "pushed": "2026-12-09T03:36:46Z",
+        "created": "2026-10-25T08:09:52Z",
+        "lang": "Dart",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+      },
+      {
+        "repo": "kelai141/dsh-mobile-apk",
+        "stars": 1194,
+        "pushed": "2026-12-06T12:34:00Z",
+        "created": "2026-08-13T23:55:34Z",
+        "lang": "Kotlin",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑），为dsh本地运行设计的高性能方案"
+      },
+      {
+        "repo": "mexiaosqwq/dsh-web-mobile",
+        "stars": 201,
+        "pushed": "2026-12-05T15:30:18Z",
+        "created": "2026-08-15T00:22:16Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DSH Web UI 移动端适配：窄屏好用，宽屏适用"
+      },
+      {
+        "repo": "Imzl-zl/deepseek-harness-mobile",
+        "stars": 9,
+        "pushed": "2026-12-08T09:35:48Z",
+        "created": "2026-09-30T23:36:30Z",
+        "lang": "Dart",
+        "archived": false,
+        "fork": false,
+        "desc": "把 DeepSeek Harness 装进手机：手机端 App + 电脑侧 DSH 插件 + 公网中转（端到端加密）"
+      },
+      {
+        "repo": "zdx8637-gitdog/dshmobile",
+        "stars": 7,
+        "pushed": "2026-12-07T13:48:35Z",
+        "created": "2026-08-16T09:51:26Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Remotely control DeepSeek Harness from your phone: Android App + cloud relay + PC plugin. One persistent QR code, three uses — download, pairing, and login/grant."
+      },
+      {
+        "repo": "msz-legend/dsh-mobile-agent",
+        "stars": 3,
+        "pushed": "2026-12-08T14:41:32Z",
+        "created": "2026-10-31T06:44:33Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Use your phone as a secure remote for DSH Desktop — bind with a password, reuse the same web UI, streaming replies & tool approvals on mobile. 手机浏览器安全接入 DSH Desktop：密码绑定、复用现有 Web UI、流式回显、工具审批。MIT"
+      }
+    ]
+  },
+  "distribution": {
+    "all_active": {
+      "repos": 2006,
+      "with_releases": 1457,
+      "release_downloads": 3422833,
+      "zero_download_releases": 704,
+      "with_package_name": 1887,
+      "published_npm": 1348,
+      "named_unpublished": 539,
+      "npm_weekly": 12958531,
+      "npm_weekly_median": 337
+    },
+    "native_active": {
+      "repos": 2006,
+      "with_releases": 1457,
+      "release_downloads": 3422833,
+      "zero_download_releases": 704,
+      "with_package_name": 1887,
+      "published_npm": 1348,
+      "named_unpublished": 539,
+      "npm_weekly": 12958531,
+      "npm_weekly_median": 337
+    }
+  }
+}

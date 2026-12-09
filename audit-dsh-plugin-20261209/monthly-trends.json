@@ -1,0 +1,94 @@
+{
+  "2026-10": {
+    "repos": 8074,
+    "families": {
+      "engineering-and-delivery": 1683,
+      "market-and-skills": 401,
+      "visual-and-media": 255,
+      "knowledge-and-context": 664,
+      "model-and-provider": 1301,
+      "unclassified-or-low-signal": 1236,
+      "workflow-and-agents": 106,
+      "ui-and-theme": 451,
+      "client-and-shell": 879,
+      "search-and-web": 454,
+      "security-and-remote": 197,
+      "communication-and-notify": 163,
+      "fun-and-novelty": 71,
+      "documents-and-office": 188,
+      "vertical-domain": 25
+    },
+    "signals": {
+      "模型路由": {
+        "repos": 307,
+        "owners": 281
+      },
+      "上下文压缩": {
+        "repos": 24,
+        "owners": 24
+      },
+      "协作派工": {
+        "repos": 35,
+        "owners": 34
+      },
+      "任务看板": {
+        "repos": 18,
+        "owners": 18
+      },
+      "内容生产": {
+        "repos": 16,
+        "owners": 16
+      },
+      "审查测试": {
+        "repos": 8,
+        "owners": 8
+      }
+    }
+  },
+  "2026-11": {
+    "repos": 10461,
+    "families": {
+      "engineering-and-delivery": 2220,
+      "unclassified-or-low-signal": 1842,
+      "ui-and-theme": 669,
+      "search-and-web": 604,
+      "workflow-and-agents": 151,
+      "knowledge-and-context": 956,
+      "documents-and-office": 246,
+      "client-and-shell": 881,
+      "model-and-provider": 1464,
+      "market-and-skills": 501,
+      "communication-and-notify": 220,
+      "visual-and-media": 327,
+      "security-and-remote": 278,
+      "fun-and-novelty": 83,
+      "vertical-domain": 19
+    },
+    "signals": {
+      "模型路由": {
+        "repos": 272,
+        "owners": 267
+      },
+      "上下文压缩": {
+        "repos": 50,
+        "owners": 47
+      },
+      "协作派工": {
+        "repos": 49,
+        "owners": 49
+      },
+      "任务看板": {
+        "repos": 37,
+        "owners": 36
+      },
+      "内容生产": {
+        "repos": 35,
+        "owners": 29
+      },
+      "审查测试": {
+        "repos": 15,
+        "owners": 15
+      }
+    }
+  }
+}

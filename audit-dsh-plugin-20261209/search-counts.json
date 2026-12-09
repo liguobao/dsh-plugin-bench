@@ -1,0 +1,45 @@
+{
+  "topic": {
+    "total_count": 38012,
+    "incomplete_results": false
+  },
+  "zero_stars": {
+    "total_count": 19857,
+    "incomplete_results": false
+  },
+  "starred": {
+    "total_count": 18155,
+    "incomplete_results": false
+  },
+  "ten_stars": {
+    "total_count": 2437,
+    "incomplete_results": false
+  },
+  "post_release": {
+    "total_count": 3545,
+    "incomplete_results": false
+  },
+  "post_release_starred": {
+    "total_count": 2129,
+    "incomplete_results": false
+  },
+  "post_release_ten_stars": {
+    "total_count": 641,
+    "incomplete_results": false
+  },
+  "preexisting_post_release": {
+    "total_count": 2853,
+    "incomplete_results": false
+  },
+  "captured_at": "2026-12-09T03:43:32.731255+00:00",
+  "queries": {
+    "topic": "topic:dsh-plugin",
+    "zero_stars": "topic:dsh-plugin stars:0",
+    "starred": "topic:dsh-plugin stars:>=1",
+    "ten_stars": "topic:dsh-plugin stars:>=10",
+    "post_release": "topic:dsh-plugin pushed:>=2026-12-05T14:16:33Z",
+    "post_release_starred": "topic:dsh-plugin pushed:>=2026-12-05T14:16:33Z stars:>=1",
+    "post_release_ten_stars": "topic:dsh-plugin pushed:>=2026-12-05T14:16:33Z stars:>=10",
+    "preexisting_post_release": "topic:dsh-plugin created:<2026-12-05 pushed:>=2026-12-05T14:16:33Z"
+  }
+}
