@@ -1,0 +1,131 @@
+{
+  "snapshot_date": "2026-12-09",
+  "source_commit": "1430f4ebd28aaf401770cbf12097d9b194ddf5f6",
+  "sources": [
+    "audit-dsh-plugin-20261209/dist_check.jsonl",
+    "audit-dsh-plugin-20261209/review/active-reviewed.jsonl"
+  ],
+  "scope": "2004 native active starred repositories; latest ten releases per repository; cumulative asset download counts",
+  "top10": [
+    {
+      "repo": "elysia395/dsh-wallpaper-engine",
+      "releases": 10,
+      "latest_release": "2026-12-04T07:32:54Z",
+      "rel_downloads": 1613355,
+      "truncated_assets": 0,
+      "npm_name": "dsh-plugin-wallpaper-engine",
+      "npm_exists": true,
+      "npm_weekly": 19065,
+      "rank": 1,
+      "use": "壁纸与桌面外观"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "releases": 10,
+      "latest_release": "2026-12-08T01:38:58Z",
+      "rel_downloads": 730780,
+      "truncated_assets": 0,
+      "npm_name": null,
+      "npm_exists": null,
+      "npm_weekly": null,
+      "rank": 2,
+      "use": "Android 本机运行 Harness 与远程连接"
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "releases": 10,
+      "latest_release": "2026-12-09T03:15:48Z",
+      "rel_downloads": 119145,
+      "truncated_assets": 0,
+      "npm_name": null,
+      "npm_exists": null,
+      "npm_weekly": null,
+      "rank": 3,
+      "use": "常驻 Bot 与团队协作"
+    },
+    {
+      "repo": "kelai141/dsh-mobile-apk",
+      "releases": 10,
+      "latest_release": "2026-11-22T03:02:01Z",
+      "rel_downloads": 98713,
+      "truncated_assets": 0,
+      "npm_name": null,
+      "npm_exists": null,
+      "npm_weekly": null,
+      "rank": 4,
+      "use": "内嵌 Termux 的 Android 本地运行客户端"
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "releases": 10,
+      "latest_release": "2026-12-07T10:01:53Z",
+      "rel_downloads": 91292,
+      "truncated_assets": 0,
+      "npm_name": "deepseek-harness-desktop",
+      "npm_exists": true,
+      "npm_weekly": 108,
+      "rank": 5,
+      "use": "DSH 桌面客户端"
+    },
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "releases": 10,
+      "latest_release": "2026-12-07T09:09:19Z",
+      "rel_downloads": 57566,
+      "truncated_assets": 0,
+      "npm_name": "dsh-our-free-model",
+      "npm_exists": true,
+      "npm_weekly": 6473,
+      "rank": 6,
+      "use": "免费模型与多供应商接入"
+    },
+    {
+      "repo": "dataelement/dsh-desktop",
+      "releases": 10,
+      "latest_release": "2026-12-04T12:56:31Z",
+      "rel_downloads": 53462,
+      "truncated_assets": 0,
+      "npm_name": "dsh-desktop",
+      "npm_exists": true,
+      "npm_weekly": 148,
+      "rank": 7,
+      "use": "DSH 桌面客户端"
+    },
+    {
+      "repo": "fourzkw/dsh-drawai",
+      "releases": 3,
+      "latest_release": "2026-11-17T17:41:47Z",
+      "rel_downloads": 35011,
+      "truncated_assets": 0,
+      "npm_name": "dsh-drawai",
+      "npm_exists": true,
+      "npm_weekly": 4132,
+      "rank": 8,
+      "use": "可编辑画布与模型改图工具"
+    },
+    {
+      "repo": "liguobao/ds-harness-remote",
+      "releases": 10,
+      "latest_release": "2026-12-01T09:34:07Z",
+      "rel_downloads": 33530,
+      "truncated_assets": 0,
+      "npm_name": "ds-harness-remote",
+      "npm_exists": true,
+      "npm_weekly": 28191,
+      "rank": 9,
+      "use": "跨设备远程使用 DSH、Codex、Claude Code 等 Agent"
+    },
+    {
+      "repo": "Ebony-Vinyl/EAC-design-world",
+      "releases": 7,
+      "latest_release": "2026-12-05T19:27:36Z",
+      "rel_downloads": 33059,
+      "truncated_assets": 0,
+      "npm_name": "eac-design-world",
+      "npm_exists": true,
+      "npm_weekly": 2042,
+      "rank": 10,
+      "use": "本地视频制作与设计"
+    }
+  ]
+}

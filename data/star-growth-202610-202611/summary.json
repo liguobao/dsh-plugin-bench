@@ -1,0 +1,97 @@
+{
+  "retrieved_on": "2026-12-10",
+  "query": "topic:dsh-plugin stars:>=1000",
+  "candidate_count": 136,
+  "history_count": 136,
+  "window": [
+    "2026-10-01",
+    "2026-11-30"
+  ],
+  "method": "Sum daily stars created from GitHub stargazers/history; use dates derived from week Unix timestamps and Sunday-based days array. API day boundaries are not guaranteed UTC. Counts are stars created, not snapshot net change. Ranking is within current >=1000-star topic candidates, filtered to DSH-native projects; mirrors remain separate repositories.",
+  "api_docs": "https://docs.github.com/en/rest/activity/starring#get-repository-star-history",
+  "top10": [
+    {
+      "repo": "Ebony-Vinyl/dsh-our-free-model",
+      "october": 51950,
+      "november": 38587,
+      "total": 90537,
+      "use": "免费模型与多供应商接入"
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "october": 3780,
+      "november": 31707,
+      "total": 35487,
+      "use": "Android 本机运行 Harness 与远程连接"
+    },
+    {
+      "repo": "kingcharleslzy-ai/dsh-purge",
+      "october": 3848,
+      "november": 10267,
+      "total": 14115,
+      "use": "宿主补丁、提示词与运行控制"
+    },
+    {
+      "repo": "Fei-Craft/DS-Bot",
+      "october": 4665,
+      "november": 4811,
+      "total": 9476,
+      "use": "常驻 Bot 与团队协作"
+    },
+    {
+      "repo": "dsh-market/dsh-market",
+      "october": 4860,
+      "november": 3964,
+      "total": 8824,
+      "use": "插件市场"
+    },
+    {
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "october": 4437,
+      "november": 4280,
+      "total": 8717,
+      "use": "插件目录与发现"
+    },
+    {
+      "repo": "anywhere-labs/dsh-desktop",
+      "october": 5232,
+      "november": 3215,
+      "total": 8447,
+      "use": "DSH 桌面客户端"
+    },
+    {
+      "repo": "elysia395/dsh-wallpaper-engine",
+      "october": 3887,
+      "november": 4184,
+      "total": 8071,
+      "use": "壁纸与桌面外观"
+    },
+    {
+      "repo": "dataelement/dsh-desktop",
+      "october": 5548,
+      "november": 2409,
+      "total": 7957,
+      "use": "DSH 桌面客户端"
+    },
+    {
+      "repo": "mmparko/dsh-purge",
+      "october": 2812,
+      "november": 3478,
+      "total": 6290,
+      "use": "dsh-purge 镜像仓库"
+    }
+  ],
+  "excluded_above_top10_cutoff": {
+    "morluto/rea": "已有分类 unrelated",
+    "deepseek-ai/deepseek-harness": "宿主本体",
+    "tt-a1i/archify": "已有分类 adapted",
+    "mvanhorn/last30days-skill": "通用跨 Agent 搜索 Skill，README 复核",
+    "nexu-io/open-design": "已有分类 adapted",
+    "walkinglabs/learn-harness-engineering": "已有分类 adapted",
+    "nexu-io/openmotion": "独立视频工作室，支持多种 Agent，README 复核",
+    "tw93/Mole": "独立系统清理工具，README 复核",
+    "Tencent/WeKnora": "已有分类 adapted",
+    "alchaincyf/huashu-design": "通用跨 Agent 设计 Skill，README 复核",
+    "QingYunA/answer-me-with-html": "通用跨 Agent HTML Skill，README 复核"
+  }
+}

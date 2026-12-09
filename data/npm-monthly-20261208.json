@@ -1,0 +1,56 @@
+{
+  "window": "2026-11-09:2026-12-08",
+  "days": 30,
+  "remote_package": {
+    "name": "ds-harness-remote",
+    "repository": {
+      "url": "git+https://github.com/liguobao/ds-harness-remote.git",
+      "type": "git",
+      "directory": "packages/plugin"
+    }
+  },
+  "packages": [
+    {
+      "downloads": 11222303,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "dsh-mobile-plugin",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/dsh-mobile-plugin"
+    },
+    {
+      "downloads": 1033715,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "dshmarket",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/dshmarket"
+    },
+    {
+      "downloads": 310231,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "dsh-browser-cdp",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/dsh-browser-cdp"
+    },
+    {
+      "downloads": 482671,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "dsh-context",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/dsh-context"
+    },
+    {
+      "downloads": 518135,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "dsh-agent-compare",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/dsh-agent-compare"
+    },
+    {
+      "downloads": 136815,
+      "start": "2026-11-09",
+      "end": "2026-12-08",
+      "package": "ds-harness-remote",
+      "source": "https://api.npmjs.org/downloads/point/2026-11-09:2026-12-08/ds-harness-remote"
+    }
+  ]
+}
