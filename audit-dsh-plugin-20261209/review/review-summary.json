@@ -1,0 +1,767 @@
+{
+  "anchor": "2026-12-05T14:16:33Z",
+  "window_utc": [
+    "2026-10-01T00:00:00Z",
+    "2026-12-01T00:00:00Z"
+  ],
+  "enumerated": 37364,
+  "classification": {
+    "native": 36030,
+    "adapted": 133,
+    "unrelated": 1106,
+    "core-excluded": 1,
+    "unclassified": 94
+  },
+  "native": 36030,
+  "anchor_all": 3697,
+  "active_starred": 2236,
+  "native_anchor": 3405,
+  "native_active_starred": 2004,
+  "native_tiers": {
+    "100+": {
+      "total": 400,
+      "anchor": 171
+    },
+    "20–99": {
+      "total": 848,
+      "anchor": 211
+    },
+    "5–19": {
+      "total": 2568,
+      "anchor": 343
+    },
+    "1–4": {
+      "total": 13117,
+      "anchor": 1279
+    },
+    "0": {
+      "total": 19097,
+      "anchor": 1401
+    }
+  },
+  "native_one_shot": 12227,
+  "native_languages": [
+    [
+      "JavaScript",
+      26430
+    ],
+    [
+      "TypeScript",
+      7133
+    ],
+    [
+      "Python",
+      1089
+    ],
+    [
+      "Unknown",
+      344
+    ],
+    [
+      "HTML",
+      224
+    ],
+    [
+      "PowerShell",
+      209
+    ],
+    [
+      "Shell",
+      138
+    ],
+    [
+      "C#",
+      113
+    ]
+  ],
+  "high_star": {
+    "total": 2099,
+    "active": 514,
+    "stalled": 1585,
+    "stalled_one_shot": 111,
+    "definite": 1525,
+    "borderline": 60,
+    "top_definite": [
+      {
+        "repo": "kingcharleslzy-ai/dsh-purge",
+        "stars": 16505,
+        "pushed": "2026-11-30T14:20:35Z",
+        "created": "2026-10-16T07:44:27Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。"
+      },
+      {
+        "repo": "MeteorNOX/DeepSeek-Balance-Whale-Widget",
+        "stars": 7578,
+        "pushed": "2026-10-11T12:25:55Z",
+        "created": "2026-08-18T03:13:51Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness（DSH）一只住在 DSH 界面右下角的小鲸鱼娘，帮你盯着DeepSeek账户余额。QQ弹弹，支持拖拽吸附、左吸附翻转、数字滚动动画，随界面自动启用，建议直接喊来你的dsh安装"
+      },
+      {
+        "repo": "yjh051108/dsh-routing-suite",
+        "stars": 6993,
+        "pushed": "2026-09-18T23:10:58Z",
+        "created": "2026-08-14T21:20:55Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "dsh-routing-suite — injector + router-standard kit: install the runtime injector first, then the task-aware reasoning-mode router preset (measured P1-P23)."
+      },
+      {
+        "repo": "mmparko/dsh-purge",
+        "stars": 6764,
+        "pushed": "2026-10-13T05:50:46Z",
+        "created": "2026-10-13T05:14:47Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 破甲 (mirror of YuJunZhiXue/dsh-purge) — 上游即将删库，此为本仓库全量镜像：含全部分支/73 个 tag/完整提交历史。原作者署名与二开要求见 README 署名章节。"
+      },
+      {
+        "repo": "Ebony-Vinyl/EAC-Desktop",
+        "stars": 4024,
+        "pushed": "2026-11-28T12:47:51Z",
+        "created": "2026-08-14T16:29:54Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Embracing All Creation (Desktop) — Dedicated to the Harmonious Coexistence of Hundreds of DSH Plugins / 揽尽万象（桌面版） —— 致力于让数百个DSH插件和谐共存"
+      },
+      {
+        "repo": "xiaobright/dsh-anchored-standard",
+        "stars": 3690,
+        "pushed": "2026-10-21T16:32:08Z",
+        "created": "2026-08-14T14:06:39Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Two-phase DeepSeek Harness preset: Minimal-aligned bootstrap, then full Standard tools (Project2 98/99)"
+      },
+      {
+        "repo": "chuspeeism/dashi-taskboard",
+        "stars": 3587,
+        "pushed": "2026-12-03T09:43:31Z",
+        "created": "2026-07-24T14:14:07Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness"
+      },
+      {
+        "repo": "Small-tailqwq/dsh-deep-whale",
+        "stars": 3182,
+        "pushed": "2026-12-01T04:48:13Z",
+        "created": "2026-08-13T13:02:14Z",
+        "lang": "TypeScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Whale Girl skin series for DeepSeek Harness. 适用于 DeepSeek Harness 的，鲸鱼娘系列皮肤。"
+      },
+      {
+        "repo": "Devin-AXIS/deepseek-design",
+        "stars": 2220,
+        "pushed": "2026-11-28T03:42:30Z",
+        "created": "2026-08-15T13:08:53Z",
+        "lang": "HTML",
+        "archived": false,
+        "fork": false,
+        "desc": "Independent native Design (including PPT) and Video plugins for DeepSeek Harness."
+      },
+      {
+        "repo": "woniuniuniu/dsh-media-desk",
+        "stars": 1895,
+        "pushed": "2026-11-18T14:29:36Z",
+        "created": "2026-11-02T04:49:29Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness 自媒体工作台插件：一句话记灵感，一键生成脚本、封面、配图和分镜"
+      }
+    ],
+    "top_borderline": [
+      {
+        "repo": "T-Auto/dsh-ops",
+        "stars": 6177,
+        "pushed": "2026-12-05T04:34:36Z",
+        "created": "2026-10-08T07:09:25Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "A toolkit for low-level operations in DSH, designed to reduce token usage and task execution time / DSH 底层操作工具插件，旨在减少 Token 消耗与任务耗时"
+      },
+      {
+        "repo": "ningbainb/deepseek-harness-desktop",
+        "stars": 987,
+        "pushed": "2026-12-05T03:50:37Z",
+        "created": "2026-08-13T19:50:01Z",
+        "lang": "JavaScript",
+        "archived": false,
+        "fork": false,
+        "desc": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins."
+      },
+      {
+        "repo": "Clarklevis1995/dsh-mobile",
+        "stars": 881,
+        "pushed": "2026-12-05T03:38:10Z",
+        "created": "2026-08-17T15:52:40Z",
+        "lang": "Kotlin",
+        "archived": false,
+        "fork": false,
+        "desc": "DeepSeek Harness Mobile 是一个面向 DeepSeek Harness 的原生移动端客户端。它通过 dsh-plugin-mobile-gateway 与 Harness 建立 WebSocket 连接，将工作区、会话、实时回复和 Agent 执行轨迹带到 iPhone，同时延续 DeepSeek WebUI 克制、清晰的视觉语言"
+      }
+    ]
+  },
+  "families_all": {
+    "engineering-and-delivery": 8088,
+    "unclassified-or-low-signal": 6791,
+    "model-and-provider": 5359,
+    "client-and-shell": 3381,
+    "knowledge-and-context": 2984,
+    "search-and-web": 2242,
+    "ui-and-theme": 1973,
+    "market-and-skills": 1852,
+    "visual-and-media": 1245,
+    "security-and-remote": 990,
+    "documents-and-office": 803,
+    "communication-and-notify": 695,
+    "workflow-and-agents": 562,
+    "fun-and-novelty": 298,
+    "vertical-domain": 101
+  },
+  "families_native": {
+    "engineering-and-delivery": 7837,
+    "unclassified-or-low-signal": 6564,
+    "model-and-provider": 5244,
+    "client-and-shell": 3293,
+    "knowledge-and-context": 2800,
+    "search-and-web": 2135,
+    "ui-and-theme": 1957,
+    "market-and-skills": 1735,
+    "visual-and-media": 1162,
+    "security-and-remote": 964,
+    "documents-and-office": 749,
+    "communication-and-notify": 679,
+    "workflow-and-agents": 520,
+    "fun-and-novelty": 294,
+    "vertical-domain": 97
+  },
+  "families_active_native": {
+    "engineering-and-delivery": 452,
+    "unclassified-or-low-signal": 304,
+    "model-and-provider": 275,
+    "knowledge-and-context": 198,
+    "client-and-shell": 170,
+    "market-and-skills": 116,
+    "search-and-web": 107,
+    "security-and-remote": 81,
+    "ui-and-theme": 74,
+    "visual-and-media": 53,
+    "workflow-and-agents": 49,
+    "documents-and-office": 49,
+    "communication-and-notify": 41,
+    "vertical-domain": 21,
+    "fun-and-novelty": 14
+  },
+  "families_head_native": {
+    "engineering-and-delivery": 95,
+    "model-and-provider": 80,
+    "client-and-shell": 57,
+    "unclassified-or-low-signal": 56,
+    "market-and-skills": 51,
+    "knowledge-and-context": 46,
+    "search-and-web": 29,
+    "security-and-remote": 22,
+    "workflow-and-agents": 19,
+    "visual-and-media": 18,
+    "ui-and-theme": 12,
+    "documents-and-office": 11,
+    "communication-and-notify": 9,
+    "fun-and-novelty": 7,
+    "vertical-domain": 2
+  },
+  "families_tail_native": {
+    "engineering-and-delivery": 357,
+    "unclassified-or-low-signal": 248,
+    "model-and-provider": 195,
+    "knowledge-and-context": 152,
+    "client-and-shell": 113,
+    "search-and-web": 78,
+    "market-and-skills": 65,
+    "ui-and-theme": 62,
+    "security-and-remote": 59,
+    "documents-and-office": 38,
+    "visual-and-media": 35,
+    "communication-and-notify": 32,
+    "workflow-and-agents": 30,
+    "vertical-domain": 19,
+    "fun-and-novelty": 7
+  },
+  "family_anchor_native": {
+    "client-and-shell": 290,
+    "communication-and-notify": 73,
+    "documents-and-office": 89,
+    "engineering-and-delivery": 735,
+    "fun-and-novelty": 21,
+    "knowledge-and-context": 323,
+    "market-and-skills": 190,
+    "model-and-provider": 480,
+    "search-and-web": 194,
+    "security-and-remote": 106,
+    "ui-and-theme": 173,
+    "unclassified-or-low-signal": 539,
+    "vertical-domain": 21,
+    "visual-and-media": 89,
+    "workflow-and-agents": 82
+  },
+  "owners_active_native": [
+    [
+      "PerryLink",
+      163
+    ],
+    [
+      "173787247",
+      71
+    ],
+    [
+      "drscrewdriver",
+      26
+    ],
+    [
+      "jj55582498-ship-it",
+      22
+    ],
+    [
+      "MichengAI",
+      11
+    ],
+    [
+      "GongYuanCaiJi",
+      10
+    ],
+    [
+      "KunKun24",
+      9
+    ],
+    [
+      "fubai-fenzhi",
+      9
+    ],
+    [
+      "omdsh-dev",
+      8
+    ],
+    [
+      "STARDUSTLC666",
+      8
+    ]
+  ],
+  "owner_count_native_active": 1430,
+  "distribution_all": {
+    "checked": 2236,
+    "release_positive": 1647,
+    "latest_10_release_asset_downloads": 14095478,
+    "release_positive_zero_assets": 754,
+    "npm_positive": 1412,
+    "npm_named_not_confirmed": 611,
+    "npm_weekly_observed": 13345715,
+    "npm_weekly_missing": 389,
+    "unique_positive_packages": 1390,
+    "unique_packages_with_weekly": 1002,
+    "weekly_deduplicated_by_name": 13202800,
+    "package_collisions": {
+      "deepseek-harness-desktop": [
+        "anywhere-labs/dsh-desktop",
+        "ChisaAlter/Wisle",
+        "NoneadChina/Nonead-DSH-Desktop"
+      ],
+      "awesome-dsh-plugin": [
+        "awesome-dsh-plugin/awesome-dsh-plugin",
+        "beancookie/awesome-dsh-plugin"
+      ],
+      "dsh-desktop": [
+        "dataelement/dsh-desktop",
+        "vibeinging/dsh-desktop",
+        "Easyhoov/deepseek-harness-desktop-windows"
+      ],
+      "dsh-purge": [
+        "HandlerOne01/dsh-purge",
+        "ZXEB/dsh-purge",
+        "W-sir0/fractum-engine"
+      ],
+      "dsh-industry-research": [
+        "PerryLink/dsh-industry-research",
+        "zaki-zeyi/dsh-follow"
+      ],
+      "dsh-remote": [
+        "flymysql/dsh-remote",
+        "Blank-not-black/dsh-Remote"
+      ],
+      "dsh-ui-beautify": [
+        "AumiSatori/dsh-ui-beautify",
+        "Rad-Weed/DSH-UI-Beautify"
+      ],
+      "dsh-update-checker": [
+        "Airmetro/dsh-update-checker",
+        "YZz-S/dsh-update-checker"
+      ],
+      "dsh-plugins": [
+        "klarkxy/dsh-plugins",
+        "MaxFantastic/dsh-plugins",
+        "876086405Git/DSH",
+        "lukstei/dsh-plugins",
+        "ShanWuYinShe/dsh-plugins",
+        "xarleyn/dsh-plugins",
+        "hy-sde/dsh-plugins"
+      ],
+      "dsh-memory": [
+        "Starry0214/dsh-memory",
+        "kovey/dsh-memory",
+        "HluckyRing/dsh-memory"
+      ],
+      "dsh-plugin-market": [
+        "chnjames/dsh-plugin-market",
+        "0326/dsh-plugin-market"
+      ],
+      "dsh-connect-tabbit": [
+        "99kevindk/dsh-connect-tabbit",
+        "dx2020z/dsh-connect-tabbit"
+      ],
+      "dsh-obsidian": [
+        "wozoulesky/dsh-obsidian",
+        "ElioFanyu/dsh-obsidian"
+      ]
+    }
+  },
+  "distribution_native": {
+    "checked": 2004,
+    "release_positive": 1455,
+    "latest_10_release_asset_downloads": 3422160,
+    "release_positive_zero_assets": 704,
+    "npm_positive": 1347,
+    "npm_named_not_confirmed": 539,
+    "npm_weekly_observed": 12958390,
+    "npm_weekly_missing": 370,
+    "unique_positive_packages": 1325,
+    "unique_packages_with_weekly": 956,
+    "weekly_deduplicated_by_name": 12815475,
+    "package_collisions": {
+      "deepseek-harness-desktop": [
+        "anywhere-labs/dsh-desktop",
+        "ChisaAlter/Wisle",
+        "NoneadChina/Nonead-DSH-Desktop"
+      ],
+      "awesome-dsh-plugin": [
+        "awesome-dsh-plugin/awesome-dsh-plugin",
+        "beancookie/awesome-dsh-plugin"
+      ],
+      "dsh-desktop": [
+        "dataelement/dsh-desktop",
+        "vibeinging/dsh-desktop",
+        "Easyhoov/deepseek-harness-desktop-windows"
+      ],
+      "dsh-purge": [
+        "HandlerOne01/dsh-purge",
+        "ZXEB/dsh-purge",
+        "W-sir0/fractum-engine"
+      ],
+      "dsh-industry-research": [
+        "PerryLink/dsh-industry-research",
+        "zaki-zeyi/dsh-follow"
+      ],
+      "dsh-remote": [
+        "flymysql/dsh-remote",
+        "Blank-not-black/dsh-Remote"
+      ],
+      "dsh-ui-beautify": [
+        "AumiSatori/dsh-ui-beautify",
+        "Rad-Weed/DSH-UI-Beautify"
+      ],
+      "dsh-update-checker": [
+        "Airmetro/dsh-update-checker",
+        "YZz-S/dsh-update-checker"
+      ],
+      "dsh-plugins": [
+        "klarkxy/dsh-plugins",
+        "MaxFantastic/dsh-plugins",
+        "876086405Git/DSH",
+        "lukstei/dsh-plugins",
+        "ShanWuYinShe/dsh-plugins",
+        "xarleyn/dsh-plugins",
+        "hy-sde/dsh-plugins"
+      ],
+      "dsh-memory": [
+        "Starry0214/dsh-memory",
+        "kovey/dsh-memory",
+        "HluckyRing/dsh-memory"
+      ],
+      "dsh-plugin-market": [
+        "chnjames/dsh-plugin-market",
+        "0326/dsh-plugin-market"
+      ],
+      "dsh-connect-tabbit": [
+        "99kevindk/dsh-connect-tabbit",
+        "dx2020z/dsh-connect-tabbit"
+      ],
+      "dsh-obsidian": [
+        "wozoulesky/dsh-obsidian",
+        "ElioFanyu/dsh-obsidian"
+      ]
+    }
+  },
+  "months_native": {
+    "2026-10": {
+      "created": 8126,
+      "snapshot_anchor_starred": 407,
+      "families": {
+        "engineering-and-delivery": 1694,
+        "model-and-provider": 1311,
+        "unclassified-or-low-signal": 1242,
+        "client-and-shell": 887,
+        "knowledge-and-context": 667,
+        "search-and-web": 454,
+        "ui-and-theme": 453,
+        "market-and-skills": 403,
+        "visual-and-media": 255,
+        "security-and-remote": 199,
+        "documents-and-office": 189,
+        "communication-and-notify": 162,
+        "workflow-and-agents": 107,
+        "fun-and-novelty": 72,
+        "vertical-domain": 31
+      }
+    },
+    "2026-11": {
+      "created": 10505,
+      "snapshot_anchor_starred": 610,
+      "families": {
+        "engineering-and-delivery": 2230,
+        "unclassified-or-low-signal": 1843,
+        "model-and-provider": 1474,
+        "knowledge-and-context": 961,
+        "client-and-shell": 882,
+        "ui-and-theme": 670,
+        "search-and-web": 610,
+        "market-and-skills": 502,
+        "visual-and-media": 328,
+        "security-and-remote": 278,
+        "documents-and-office": 247,
+        "communication-and-notify": 220,
+        "workflow-and-agents": 156,
+        "fun-and-novelty": 84,
+        "vertical-domain": 20
+      }
+    }
+  },
+  "reviewed_readmes": 58,
+  "readmes_full_read": 8,
+  "family_overrides": 41,
+  "classification_overrides": [
+    {
+      "repo": "canyueY/dsh-mnemosyne",
+      "readme_review": "selected-sections",
+      "family_override": "knowledge-and-context",
+      "classification_override": "adapted",
+      "judgment": "adapted",
+      "reason": "独立 Mnemosyne Node 为主体，DSH 根包明确是适配层；product-first 覆盖。",
+      "readme_sha256": "f7ee84936d774bbffbefadc18e3652cae204e59a6a84632fd2ea8778552a4685",
+      "source_url": "https://github.com/canyueY/dsh-mnemosyne#readme",
+      "snapshot_date": "2026-12-09"
+    },
+    {
+      "repo": "ltmroberthk915/markpilot",
+      "readme_review": "selected-sections",
+      "family_override": "documents-and-office",
+      "classification_override": "adapted",
+      "judgment": "adapted",
+      "reason": "MarkPilot 独立编辑器与 DSH 插件分别发版；仓库总星和下载不能全归原生插件。",
+      "readme_sha256": "0843f656678b6a75b160d771adc56525d2b7c8a91b7302256d14eeb6f7a9ea16",
+      "source_url": "https://github.com/ltmroberthk915/markpilot#readme",
+      "snapshot_date": "2026-12-09"
+    }
+  ],
+  "inputs_sha256": {
+    "repos.jsonl": "d01da17b6c920b76026fca2ac75d231ed593ac5ff6ea34ad66596c6ec4ca9193",
+    "classification.jsonl": "aa543f4f4e6eaaf09a8a6ece23da61fe903382709400eb02ebc39e9ad03096d0",
+    "dist_check.jsonl": "a2d4cf44f5c19cf016f6f7d3edf1d708e2752f9856e3c558a89db34bc8ba311e",
+    "plugin_landscape.json": "338345b021e7c6cb25d2f7d0a740400388f40668706dbd3b920482995dba5702",
+    "review/readme-review.jsonl": "99882c8770fd3d3475fe0e9d46ef05e20f1ef5f216495f71784d30f8980bdef4",
+    "review/active-digest.txt": "2c288aae6b2704b05c4373fb7f994a8445426baa68df20d30a935cf86e6b9f43",
+    "review/npm-weekly-dated.json": "0f11118e7bce607e68761efd943fb5e8fce324ccf3686e2f9f7d630dbf168766",
+    "review/npm-rechecked.json": "ef359b37b30c2877b127eb7e165be5b9db0f156c0e8810f23152170e34a4ab12"
+  },
+  "dated_npm_all": {
+    "period": [
+      "2026-12-02",
+      "2026-12-08"
+    ],
+    "positive_repositories": 1413,
+    "unique_packages": 1391,
+    "download_known": 1123,
+    "download_unknown": 268,
+    "observed_downloads": 4261053,
+    "top": [
+      {
+        "package": "dsh-mobile-plugin",
+        "repos": [
+          "WNLUO/dsh-mobile-plugin"
+        ],
+        "downloads": 706187
+      },
+      {
+        "package": "rea-agents",
+        "repos": [
+          "morluto/rea"
+        ],
+        "downloads": 260019
+      },
+      {
+        "package": "dshmarket",
+        "repos": [
+          "dsh-market/dsh-market"
+        ],
+        "downloads": 182279
+      },
+      {
+        "package": "dsh-browser-cdp",
+        "repos": [
+          "drscrewdriver/dsh-browser-cdp"
+        ],
+        "downloads": 146571
+      },
+      {
+        "package": "dsh-windows-parallel-mcp",
+        "repos": [
+          "drscrewdriver/dsh-windows-parallel-mcp"
+        ],
+        "downloads": 128768
+      },
+      {
+        "package": "dsh-remote",
+        "repos": [
+          "flymysql/dsh-remote",
+          "Blank-not-black/dsh-Remote"
+        ],
+        "downloads": 108435
+      },
+      {
+        "package": "dsh-context",
+        "repos": [
+          "bowenliang123/dsh-context"
+        ],
+        "downloads": 101497
+      },
+      {
+        "package": "dsh-agent-compare",
+        "repos": [
+          "lijiaqi-AI-Product-Manager/dsh-agent-compare"
+        ],
+        "downloads": 93492
+      },
+      {
+        "package": "dsh-union-search",
+        "repos": [
+          "drscrewdriver/dsh-union-search"
+        ],
+        "downloads": 91666
+      },
+      {
+        "package": "dsh-context-compression-improved",
+        "repos": [
+          "drscrewdriver/dsh-context-compression-improved"
+        ],
+        "downloads": 83619
+      }
+    ],
+    "repository_attribution": "package-name links, not all registry repository fields individually verified; collisions are not independent usage"
+  },
+  "dated_npm_native": {
+    "period": [
+      "2026-12-02",
+      "2026-12-08"
+    ],
+    "positive_repositories": 1348,
+    "unique_packages": 1326,
+    "download_known": 1076,
+    "download_unknown": 250,
+    "observed_downloads": 3879435,
+    "top": [
+      {
+        "package": "dsh-mobile-plugin",
+        "repos": [
+          "WNLUO/dsh-mobile-plugin"
+        ],
+        "downloads": 706187
+      },
+      {
+        "package": "dshmarket",
+        "repos": [
+          "dsh-market/dsh-market"
+        ],
+        "downloads": 182279
+      },
+      {
+        "package": "dsh-browser-cdp",
+        "repos": [
+          "drscrewdriver/dsh-browser-cdp"
+        ],
+        "downloads": 146571
+      },
+      {
+        "package": "dsh-windows-parallel-mcp",
+        "repos": [
+          "drscrewdriver/dsh-windows-parallel-mcp"
+        ],
+        "downloads": 128768
+      },
+      {
+        "package": "dsh-remote",
+        "repos": [
+          "flymysql/dsh-remote",
+          "Blank-not-black/dsh-Remote"
+        ],
+        "downloads": 108435
+      },
+      {
+        "package": "dsh-context",
+        "repos": [
+          "bowenliang123/dsh-context"
+        ],
+        "downloads": 101497
+      },
+      {
+        "package": "dsh-agent-compare",
+        "repos": [
+          "lijiaqi-AI-Product-Manager/dsh-agent-compare"
+        ],
+        "downloads": 93492
+      },
+      {
+        "package": "dsh-union-search",
+        "repos": [
+          "drscrewdriver/dsh-union-search"
+        ],
+        "downloads": 91666
+      },
+      {
+        "package": "dsh-context-compression-improved",
+        "repos": [
+          "drscrewdriver/dsh-context-compression-improved"
+        ],
+        "downloads": 83619
+      },
+      {
+        "package": "dsh-llm-openai-completions",
+        "repos": [
+          "drscrewdriver/dsh-llm-openai-completions"
+        ],
+        "downloads": 67954
+      }
+    ],
+    "repository_attribution": "package-name links, not all registry repository fields individually verified; collisions are not independent usage"
+  }
+}

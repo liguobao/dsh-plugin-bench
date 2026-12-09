@@ -4,9 +4,13 @@ DeepSeek Harness（DSH）插件生态的独立基准评估：基于 GitHub API �
 
 ## 2026 年 12 月 9 日快照
 
-[10–11 月社区插件趋势与生产力方向](report/DSH社区插件趋势-2026年10月至11月.md) · [12 月生态评估报告](report/DSH插件生态评估报告-2026-12-09.md) · [月度统计](audit-dsh-plugin-20261209/monthly-trends.json)
+[10–11 月社区插件趋势与生产力方向（完整报告）](report/DSH社区插件趋势-2026年10月至11月.md) · [复核汇总](audit-dsh-plugin-20261209/review/review-summary.json) · [逐库复核记录](audit-dsh-plugin-20261209/review/readme-review.jsonl)
 
-本次去重枚举 37,364 个仓库，取得 37,264 份非空 README。按创建月比较全量内容地图，并沿用仓库的原生、活跃有星、生产力和分发筛选。10 月与 11 月分别有 407 和 608 个生产力候选，其中 378 和 558 个查到 npm 包或 Release。运行 `python3 audit-dsh-plugin-20261209/monthly_trends.py` 可直接从快照复算趋势数据。下文保留 9 月基线及其复现流程。
+本次去重枚举 37,364 个仓库，取得 37,264 份非空 README 全文。已浏览 2,236 条活跃有星摘要，进一步复核 58 个仓库的 README（8 份全文、50 份相关章节），纠正 41 项内容分类和 2 项原生关系判定。下载全文不等于逐库读完或实际运行验证。
+
+正式报告把创建队列与老项目的期间 Release 分开，覆盖社区全貌、六类工作方向、远程方案对比、维护信号和 12 个优先试用对象，并标明 AI 创作。修正后的原生活跃有星集合为 2,004 个。原始脚本筛出的 1,996 个“生产力候选”不是可用工具数，不再用这个数量作推荐结论。npm 周下载按包名去重、固定日期并保留未知；重点修正 DS Bot 子包漏检和墨鱼工作台改名。
+
+运行 `python3 scripts/review_community_trends.py audit-dsh-plugin-20261209` 可离线复算本轮统计。`monthly-trends.json` 保留为修正前的创建队列基线；正文采用 `review/review-summary.json`。下文为 9 月历史基线及复现流程，不代表 12 月的新结论。
 
 9 月历史快照日期为 **2026-09-30**：实际枚举 16,685 个仓库；复查时 GitHub topic 官方计数为 16,688，覆盖 99.98%。完整结论见 [DSH 插件生态评估报告](report/DSH插件生态评估报告-2026-09-30.md)。
 
@@ -115,7 +119,7 @@ Top 2,000 之外的活跃有星仓库 README 补齐步骤见 `skills/github-topi
 
 生产力工具专项结果见 [生产力工具插件分析](report/DSH生产力工具插件分析-2026-09-30.md)。
 
-当前正式报告只使用 `native_audit_summary.json`，适配、蹭标签和其他非原生项目不进入报告统计。
+9 月报告使用 `native_audit_summary.json`。12 月合并报告使用 `review/review-summary.json`：正文统计和推荐均限原生集合，全 topic 口径另列方法附录。
 
 ## License
 

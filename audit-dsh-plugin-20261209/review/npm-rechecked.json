@@ -1,0 +1,324 @@
+[
+  {
+    "repo": "Fei-Craft/DS-Bot",
+    "npm_name": "ds-bot",
+    "registry_http": 200,
+    "version": "0.4.9",
+    "repository": {
+      "url": "git+https://github.com/Fei-Craft/DS-Bot.git",
+      "type": "git",
+      "directory": "ds-bot"
+    },
+    "downloads_http": 200,
+    "weekly": 20281,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/ds-bot/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/ds-bot"
+  },
+  {
+    "repo": "bowenliang123/dsh-context",
+    "npm_name": "dsh-context",
+    "registry_http": 200,
+    "version": "0.92.0",
+    "repository": {
+      "url": "git+https://github.com/bowenliang123/dsh-context.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 101497,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-context/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-context"
+  },
+  {
+    "repo": "omdsh-dev/DSH-better-sidebar",
+    "npm_name": "dsh-better-sidebar",
+    "registry_http": 200,
+    "version": "0.33.0",
+    "repository": {
+      "url": "https://github.com/omdsh-dev/DSH-better-sidebar",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 51554,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-better-sidebar/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-better-sidebar"
+  },
+  {
+    "repo": "liguobao/ds-harness-remote",
+    "npm_name": "ds-harness-remote",
+    "registry_http": 200,
+    "version": "0.6.9",
+    "repository": {
+      "url": "git+https://github.com/liguobao/ds-harness-remote.git",
+      "type": "git",
+      "directory": "packages/plugin"
+    },
+    "downloads_http": 200,
+    "weekly": 25279,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/ds-harness-remote/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/ds-harness-remote"
+  },
+  {
+    "repo": "shaobeichen/dsh-pocket",
+    "npm_name": "dsh-pocket",
+    "registry_http": 200,
+    "version": "2.13.3",
+    "repository": {
+      "url": "git+https://github.com/shaobeichen/dsh-pocket.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 4946,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-pocket/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-pocket"
+  },
+  {
+    "repo": "NanmiCoder/dsh-agent-teams",
+    "npm_name": "@nanmicoder/dsh-agent-teams",
+    "registry_http": 200,
+    "version": "0.1.33",
+    "repository": {
+      "url": "git+https://github.com/NanmiCoder/dsh-agent-teams.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 14987,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/%40nanmicoder%2Fdsh-agent-teams/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/%40nanmicoder%2Fdsh-agent-teams"
+  },
+  {
+    "repo": "saya-ch/dsh-mobile",
+    "npm_name": "dsh-mobile",
+    "registry_http": 200,
+    "version": "0.9.14",
+    "repository": {
+      "url": "git+https://github.com/saya-ch/dsh-mobile.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 8833,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-mobile/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-mobile"
+  },
+  {
+    "repo": "dream-num/dsh-univer-office",
+    "npm_name": "dsh-univer-office",
+    "registry_http": 200,
+    "version": "0.6.3",
+    "repository": {
+      "url": "git+https://github.com/dream-num/dsh-univer-office.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 10466,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-univer-office/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-univer-office"
+  },
+  {
+    "repo": "SAOS-3624/dsh-video-storyboard",
+    "npm_name": "dsh-video-storyboard",
+    "registry_http": 200,
+    "version": "0.8.5",
+    "repository": {
+      "url": "git+https://github.com/SAOS-3624/dsh-video-storyboard.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 6368,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-video-storyboard/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-video-storyboard"
+  },
+  {
+    "repo": "lijiaqi-AI-Product-Manager/dsh-agent-compare",
+    "npm_name": "dsh-agent-compare",
+    "registry_http": 200,
+    "version": "3.6.1",
+    "repository": {
+      "url": "git+https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 93492,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-agent-compare/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-agent-compare"
+  },
+  {
+    "repo": "Tranquillitatis-Lab/dsh-live-compact",
+    "npm_name": "dsh-live-compact",
+    "registry_http": 200,
+    "version": "1.1.17",
+    "repository": {
+      "url": "git+https://github.com/Tranquillitatis-Lab/dsh-live-compact.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 2111,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-live-compact/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-live-compact"
+  },
+  {
+    "repo": "xiaoso456/dsh-workflow-lite",
+    "npm_name": "@xiaoso/dsh-workflow-lite",
+    "registry_http": 200,
+    "version": "0.13.1",
+    "repository": {
+      "url": "git+https://github.com/xiaoso456/dsh-workflow-lite.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 1135,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/%40xiaoso%2Fdsh-workflow-lite/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/%40xiaoso%2Fdsh-workflow-lite"
+  },
+  {
+    "repo": "wm-1688/dsh-workbench",
+    "npm_name": "dsh-moyu-workbench",
+    "registry_http": 200,
+    "version": "0.2.10",
+    "repository": {
+      "url": "git+https://github.com/wm-1688/dsh-workbench.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 1003,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-moyu-workbench/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-moyu-workbench"
+  },
+  {
+    "repo": "PerryLink/dsh-research-report",
+    "npm_name": "dsh-research-report",
+    "registry_http": 200,
+    "version": "0.4.6",
+    "repository": {
+      "url": "git+https://github.com/PerryLink/dsh-research-report.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 819,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-research-report/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-research-report"
+  },
+  {
+    "repo": "topmindspace/dsh-super-kanban",
+    "npm_name": "dsh-super-kanban",
+    "registry_http": 200,
+    "version": "0.12.1",
+    "repository": {
+      "url": "git+https://github.com/topmindspace/dsh-super-kanban.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 773,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-super-kanban/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-super-kanban"
+  },
+  {
+    "repo": "NightFrost42/dsh-compaction-weave",
+    "npm_name": "dsh-compaction-weave",
+    "registry_http": 200,
+    "version": "0.8.7",
+    "repository": {
+      "url": "git+https://github.com/NightFrost42/dsh-compaction-weave.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 5079,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-compaction-weave/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-compaction-weave"
+  },
+  {
+    "repo": "copylee711/dsh-office",
+    "npm_name": "@copylee/dsh-office",
+    "registry_http": 200,
+    "version": "1.2.2",
+    "repository": {
+      "url": "git+https://github.com/copylee711/dsh-office.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 1374,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/%40copylee%2Fdsh-office/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/%40copylee%2Fdsh-office"
+  },
+  {
+    "repo": "PerryLink/dsh-docx-redline",
+    "npm_name": "dsh-docx-redline",
+    "registry_http": 200,
+    "version": "0.2.2",
+    "repository": {
+      "url": "git+https://github.com/PerryLink/dsh-docx-redline.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 347,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-docx-redline/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-docx-redline"
+  },
+  {
+    "repo": "PerryLink/dsh-freight-audit",
+    "npm_name": "dsh-freight-audit",
+    "registry_http": 200,
+    "version": "0.2.2",
+    "repository": {
+      "url": "git+https://github.com/PerryLink/dsh-freight-audit.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 296,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-freight-audit/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-freight-audit"
+  },
+  {
+    "repo": "PerryLink/dsh-pim-lint",
+    "npm_name": "dsh-pim-lint",
+    "registry_http": 200,
+    "version": "0.2.2",
+    "repository": {
+      "url": "git+https://github.com/PerryLink/dsh-pim-lint.git",
+      "type": "git"
+    },
+    "downloads_http": 200,
+    "weekly": 273,
+    "start": "2026-12-02",
+    "end": "2026-12-08",
+    "registry_url": "https://registry.npmjs.org/dsh-pim-lint/latest",
+    "download_url": "https://api.npmjs.org/downloads/point/last-week/dsh-pim-lint"
+  }
+]

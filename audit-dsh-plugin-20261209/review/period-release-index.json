@@ -1,0 +1,2052 @@
+[
+  {
+    "repo": "deepseek-ai/deepseek-harness",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 20,
+    "releases": [
+      {
+        "tag_name": "dsh-v0.2.3-alpha.3",
+        "published_at": "2026-11-28T12:36:49Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.3"
+      },
+      {
+        "tag_name": "dsh-v0.2.3-alpha.2",
+        "published_at": "2026-11-22T11:00:39Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.2"
+      },
+      {
+        "tag_name": "dsh-v0.2.3-alpha.1",
+        "published_at": "2026-11-22T03:19:36Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.3-alpha.1"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-rc.5",
+        "published_at": "2026-11-18T12:51:39Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.5"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-rc.4",
+        "published_at": "2026-11-17T17:53:41Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.4"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-rc.3",
+        "published_at": "2026-11-13T07:56:55Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.3"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-rc.2",
+        "published_at": "2026-11-11T11:33:06Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.2"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-rc.1",
+        "published_at": "2026-11-04T13:07:14Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-rc.1"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-alpha.3",
+        "published_at": "2026-11-03T07:56:48Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-alpha.3"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-rc.5",
+        "published_at": "2026-10-30T02:12:26Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.5"
+      },
+      {
+        "tag_name": "dsh-v0.2.2-alpha.2",
+        "published_at": "2026-10-28T02:50:54Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.2-alpha.2"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-rc.4",
+        "published_at": "2026-10-28T02:49:58Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.4"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-rc.3",
+        "published_at": "2026-10-23T15:26:39Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.3"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-rc.2",
+        "published_at": "2026-10-17T08:16:33Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.2"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-rc.1",
+        "published_at": "2026-10-17T05:22:10Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-rc.1"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-alpha.5",
+        "published_at": "2026-10-16T12:23:28Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-alpha.5"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-alpha.4",
+        "published_at": "2026-10-15T13:40:02Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-alpha.4"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-alpha.3",
+        "published_at": "2026-10-14T13:32:15Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-alpha.3"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-alpha.2",
+        "published_at": "2026-10-09T11:09:26Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-alpha.2"
+      },
+      {
+        "tag_name": "dsh-v0.2.1-alpha.1",
+        "published_at": "2026-10-03T06:42:19Z",
+        "html_url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.2.1-alpha.1"
+      }
+    ]
+  },
+  {
+    "repo": "bowenliang123/dsh-context",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 49,
+    "releases": [
+      {
+        "tag_name": "v0.89.0",
+        "published_at": "2026-11-30T07:36:08Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.89.0"
+      },
+      {
+        "tag_name": "v0.88.0",
+        "published_at": "2026-11-28T01:40:08Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.88.0"
+      },
+      {
+        "tag_name": "v0.87.2",
+        "published_at": "2026-11-26T03:09:46Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.87.2"
+      },
+      {
+        "tag_name": "v0.87.1",
+        "published_at": "2026-11-22T18:14:42Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.87.1"
+      },
+      {
+        "tag_name": "v0.87.0",
+        "published_at": "2026-11-21T05:35:43Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.87.0"
+      },
+      {
+        "tag_name": "v0.86.0",
+        "published_at": "2026-11-18T17:15:36Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.86.0"
+      },
+      {
+        "tag_name": "v0.85.1",
+        "published_at": "2026-11-15T18:44:05Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.85.1"
+      },
+      {
+        "tag_name": "v0.85.0",
+        "published_at": "2026-11-15T18:07:49Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.85.0"
+      },
+      {
+        "tag_name": "v0.84.1",
+        "published_at": "2026-11-13T03:17:49Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.84.1"
+      },
+      {
+        "tag_name": "v0.84.0",
+        "published_at": "2026-11-12T10:23:47Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.84.0"
+      },
+      {
+        "tag_name": "v0.83.1",
+        "published_at": "2026-11-10T00:52:10Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.83.1"
+      },
+      {
+        "tag_name": "v0.83.0",
+        "published_at": "2026-11-08T17:41:10Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.83.0"
+      },
+      {
+        "tag_name": "v0.82.2",
+        "published_at": "2026-11-07T11:25:38Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.82.2"
+      },
+      {
+        "tag_name": "v0.82.1",
+        "published_at": "2026-11-06T09:26:17Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.82.1"
+      },
+      {
+        "tag_name": "v0.82.0",
+        "published_at": "2026-11-05T09:45:15Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.82.0"
+      },
+      {
+        "tag_name": "v0.81.2",
+        "published_at": "2026-11-04T19:28:59Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.81.2"
+      },
+      {
+        "tag_name": "v0.81.1",
+        "published_at": "2026-11-04T18:05:09Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.81.1"
+      },
+      {
+        "tag_name": "v0.81.0",
+        "published_at": "2026-11-04T00:07:42Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.81.0"
+      },
+      {
+        "tag_name": "v0.80.3",
+        "published_at": "2026-11-03T12:06:48Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.80.3"
+      },
+      {
+        "tag_name": "v0.80.2",
+        "published_at": "2026-11-02T18:44:49Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.80.2"
+      },
+      {
+        "tag_name": "v0.80.1",
+        "published_at": "2026-11-02T18:18:41Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.80.1"
+      },
+      {
+        "tag_name": "v0.80.0",
+        "published_at": "2026-11-02T16:54:57Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.80.0"
+      },
+      {
+        "tag_name": "v0.79.0",
+        "published_at": "2026-11-01T06:39:26Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.79.0"
+      },
+      {
+        "tag_name": "v0.78.2",
+        "published_at": "2026-10-30T01:30:47Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.78.2"
+      },
+      {
+        "tag_name": "v0.78.1",
+        "published_at": "2026-10-29T09:29:30Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.78.1"
+      },
+      {
+        "tag_name": "v0.78.0",
+        "published_at": "2026-10-28T15:18:00Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.78.0"
+      },
+      {
+        "tag_name": "v0.77.0",
+        "published_at": "2026-10-25T16:50:51Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.77.0"
+      },
+      {
+        "tag_name": "v0.76.0",
+        "published_at": "2026-10-25T06:51:53Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.76.0"
+      },
+      {
+        "tag_name": "v0.75.1",
+        "published_at": "2026-10-24T06:22:37Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.75.1"
+      },
+      {
+        "tag_name": "v0.75.0",
+        "published_at": "2026-10-23T17:05:21Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.75.0"
+      },
+      {
+        "tag_name": "v0.74.0",
+        "published_at": "2026-10-21T06:37:42Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.74.0"
+      },
+      {
+        "tag_name": "v0.73.3",
+        "published_at": "2026-10-19T00:06:29Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.73.3"
+      },
+      {
+        "tag_name": "v0.73.2",
+        "published_at": "2026-10-18T13:31:01Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.73.2"
+      },
+      {
+        "tag_name": "v0.73.1",
+        "published_at": "2026-10-18T07:25:36Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.73.1"
+      },
+      {
+        "tag_name": "v0.73.0",
+        "published_at": "2026-10-17T01:48:43Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.73.0"
+      },
+      {
+        "tag_name": "v0.72.0",
+        "published_at": "2026-10-15T07:47:36Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.72.0"
+      },
+      {
+        "tag_name": "v0.71.0",
+        "published_at": "2026-10-14T18:31:33Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.71.0"
+      },
+      {
+        "tag_name": "v0.70.0",
+        "published_at": "2026-10-13T23:47:54Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.70.0"
+      },
+      {
+        "tag_name": "v0.69.1",
+        "published_at": "2026-10-12T00:41:41Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.69.1"
+      },
+      {
+        "tag_name": "v0.69.0",
+        "published_at": "2026-10-11T18:44:10Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.69.0"
+      },
+      {
+        "tag_name": "v0.68.1",
+        "published_at": "2026-10-11T13:10:12Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.68.1"
+      },
+      {
+        "tag_name": "v0.68.0",
+        "published_at": "2026-10-11T02:39:51Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.68.0"
+      },
+      {
+        "tag_name": "v0.67.0",
+        "published_at": "2026-10-10T10:11:41Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.67.0"
+      },
+      {
+        "tag_name": "v0.66.1",
+        "published_at": "2026-10-09T09:30:47Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.66.1"
+      },
+      {
+        "tag_name": "v0.66.0",
+        "published_at": "2026-10-08T17:34:10Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.66.0"
+      },
+      {
+        "tag_name": "v0.65.0",
+        "published_at": "2026-10-07T09:41:22Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.65.0"
+      },
+      {
+        "tag_name": "v0.64.0",
+        "published_at": "2026-10-05T07:26:36Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.64.0"
+      },
+      {
+        "tag_name": "v0.63.0",
+        "published_at": "2026-10-04T03:25:49Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.63.0"
+      },
+      {
+        "tag_name": "v0.62.3",
+        "published_at": "2026-10-03T02:51:41Z",
+        "html_url": "https://github.com/bowenliang123/dsh-context/releases/tag/v0.62.3"
+      }
+    ]
+  },
+  {
+    "repo": "NanmiCoder/dsh-agent-teams",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 9,
+    "releases": [
+      {
+        "tag_name": "v0.1.31",
+        "published_at": "2026-11-18T17:47:27Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.31"
+      },
+      {
+        "tag_name": "v0.1.30",
+        "published_at": "2026-11-13T03:30:36Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.30"
+      },
+      {
+        "tag_name": "v0.1.29",
+        "published_at": "2026-11-06T02:56:12Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.29"
+      },
+      {
+        "tag_name": "v0.1.28",
+        "published_at": "2026-10-30T06:35:14Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.28"
+      },
+      {
+        "tag_name": "v0.1.27",
+        "published_at": "2026-10-26T04:14:57Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.27"
+      },
+      {
+        "tag_name": "v0.1.26",
+        "published_at": "2026-10-21T09:52:01Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.26"
+      },
+      {
+        "tag_name": "v0.1.25",
+        "published_at": "2026-10-18T03:53:33Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.25"
+      },
+      {
+        "tag_name": "v0.1.24",
+        "published_at": "2026-10-18T03:02:05Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.24"
+      },
+      {
+        "tag_name": "v0.1.23",
+        "published_at": "2026-10-11T02:32:10Z",
+        "html_url": "https://github.com/NanmiCoder/dsh-agent-teams/releases/tag/v0.1.23"
+      }
+    ]
+  },
+  {
+    "repo": "omdsh-dev/DSH-better-sidebar",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 15,
+    "releases": [
+      {
+        "tag_name": "v0.34.0-alpha.2",
+        "published_at": "2026-11-29T13:28:56Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.34.0-alpha.2"
+      },
+      {
+        "tag_name": "v0.34.0-alpha.1",
+        "published_at": "2026-11-27T13:45:14Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.34.0-alpha.1"
+      },
+      {
+        "tag_name": "v0.34.0-alpha.0",
+        "published_at": "2026-11-26T06:27:16Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.34.0-alpha.0"
+      },
+      {
+        "tag_name": "v0.33.0",
+        "published_at": "2026-11-24T08:10:31Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.33.0"
+      },
+      {
+        "tag_name": "v0.32.1",
+        "published_at": "2026-11-12T13:44:02Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.32.1"
+      },
+      {
+        "tag_name": "v0.32.0",
+        "published_at": "2026-11-12T07:11:32Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.32.0"
+      },
+      {
+        "tag_name": "v0.30.1",
+        "published_at": "2026-11-05T03:00:52Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.30.1"
+      },
+      {
+        "tag_name": "v0.30.0",
+        "published_at": "2026-11-04T14:52:35Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.30.0"
+      },
+      {
+        "tag_name": "v0.28.2",
+        "published_at": "2026-10-27T15:08:45Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.28.2"
+      },
+      {
+        "tag_name": "v0.28.1",
+        "published_at": "2026-10-26T09:51:59Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.28.1"
+      },
+      {
+        "tag_name": "v0.28.0",
+        "published_at": "2026-10-17T06:23:55Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.28.0"
+      },
+      {
+        "tag_name": "v0.28.0-alpha.0",
+        "published_at": "2026-10-17T04:25:33Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.28.0-alpha.0"
+      },
+      {
+        "tag_name": "v0.26.1",
+        "published_at": "2026-10-16T02:41:49Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.26.1"
+      },
+      {
+        "tag_name": "v0.26.0",
+        "published_at": "2026-10-13T15:01:54Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.26.0"
+      },
+      {
+        "tag_name": "v0.25.0",
+        "published_at": "2026-10-09T17:39:58Z",
+        "html_url": "https://github.com/omdsh-dev/DSH-better-sidebar/releases/tag/v0.25.0"
+      }
+    ]
+  },
+  {
+    "repo": "liguobao/ds-harness-remote",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 29,
+    "releases": [
+      {
+        "tag_name": "v0.6.8",
+        "published_at": "2026-11-25T06:08:18Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.8"
+      },
+      {
+        "tag_name": "v0.6.7",
+        "published_at": "2026-11-21T05:38:36Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.7"
+      },
+      {
+        "tag_name": "v0.6.6",
+        "published_at": "2026-11-19T16:33:41Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.6"
+      },
+      {
+        "tag_name": "v0.6.5",
+        "published_at": "2026-11-14T17:34:15Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.5"
+      },
+      {
+        "tag_name": "v0.6.4",
+        "published_at": "2026-11-08T13:30:19Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.4"
+      },
+      {
+        "tag_name": "v0.6.3",
+        "published_at": "2026-11-05T16:19:57Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.3"
+      },
+      {
+        "tag_name": "v0.6.2",
+        "published_at": "2026-11-02T17:23:56Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.2"
+      },
+      {
+        "tag_name": "v0.6.0",
+        "published_at": "2026-10-30T08:34:02Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.6.0"
+      },
+      {
+        "tag_name": "v0.5.23",
+        "published_at": "2026-10-29T00:36:28Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.23"
+      },
+      {
+        "tag_name": "v0.5.22",
+        "published_at": "2026-10-27T17:33:57Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.22"
+      },
+      {
+        "tag_name": "v0.5.21",
+        "published_at": "2026-10-27T13:22:40Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.21"
+      },
+      {
+        "tag_name": "v0.5.20",
+        "published_at": "2026-10-27T05:28:27Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.20"
+      },
+      {
+        "tag_name": "v0.5.19",
+        "published_at": "2026-10-25T16:24:10Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.19"
+      },
+      {
+        "tag_name": "v0.5.18",
+        "published_at": "2026-10-23T05:46:55Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.18"
+      },
+      {
+        "tag_name": "v0.5.17",
+        "published_at": "2026-10-22T13:27:02Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.17"
+      },
+      {
+        "tag_name": "v0.5.15",
+        "published_at": "2026-10-21T16:46:16Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.15"
+      },
+      {
+        "tag_name": "v0.5.14",
+        "published_at": "2026-10-19T10:10:54Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.14"
+      },
+      {
+        "tag_name": "v0.5.13",
+        "published_at": "2026-10-18T17:11:44Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.13"
+      },
+      {
+        "tag_name": "v0.5.12",
+        "published_at": "2026-10-18T06:32:06Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.12"
+      },
+      {
+        "tag_name": "v0.5.11",
+        "published_at": "2026-10-17T18:31:06Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.11"
+      },
+      {
+        "tag_name": "v0.5.10",
+        "published_at": "2026-10-17T08:32:25Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.10"
+      },
+      {
+        "tag_name": "v0.5.8",
+        "published_at": "2026-10-15T17:21:20Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.8"
+      },
+      {
+        "tag_name": "v0.5.7",
+        "published_at": "2026-10-14T00:15:20Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.7"
+      },
+      {
+        "tag_name": "v0.5.5",
+        "published_at": "2026-10-12T17:32:35Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.5"
+      },
+      {
+        "tag_name": "v0.5.4",
+        "published_at": "2026-10-11T18:14:18Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.4"
+      },
+      {
+        "tag_name": "v0.5.3",
+        "published_at": "2026-10-11T11:20:14Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.3"
+      },
+      {
+        "tag_name": "v0.5.2",
+        "published_at": "2026-10-09T16:36:15Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.2"
+      },
+      {
+        "tag_name": "v0.5.1",
+        "published_at": "2026-10-09T05:03:45Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.1"
+      },
+      {
+        "tag_name": "v0.5.0",
+        "published_at": "2026-10-08T04:23:34Z",
+        "html_url": "https://github.com/liguobao/ds-harness-remote/releases/tag/v0.5.0"
+      }
+    ]
+  },
+  {
+    "repo": "shaobeichen/dsh-pocket",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 5,
+    "releases": [
+      {
+        "tag_name": "v2.13.2",
+        "published_at": "2026-11-22T03:28:22Z",
+        "html_url": "https://github.com/shaobeichen/dsh-pocket/releases/tag/v2.13.2"
+      },
+      {
+        "tag_name": "v2.13.1",
+        "published_at": "2026-11-15T04:10:24Z",
+        "html_url": "https://github.com/shaobeichen/dsh-pocket/releases/tag/v2.13.1"
+      },
+      {
+        "tag_name": "v2.13.0",
+        "published_at": "2026-11-14T12:25:20Z",
+        "html_url": "https://github.com/shaobeichen/dsh-pocket/releases/tag/v2.13.0"
+      },
+      {
+        "tag_name": "v2.12.0",
+        "published_at": "2026-10-17T09:48:43Z",
+        "html_url": "https://github.com/shaobeichen/dsh-pocket/releases/tag/v2.12.0"
+      },
+      {
+        "tag_name": "v2.11.0",
+        "published_at": "2026-10-12T14:42:57Z",
+        "html_url": "https://github.com/shaobeichen/dsh-pocket/releases/tag/v2.11.0"
+      }
+    ]
+  },
+  {
+    "repo": "saya-ch/dsh-mobile",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 71,
+    "releases": [
+      {
+        "tag_name": "v0.9.4",
+        "published_at": "2026-11-30T12:15:11Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.4"
+      },
+      {
+        "tag_name": "v0.9.3",
+        "published_at": "2026-11-28T08:44:40Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.3"
+      },
+      {
+        "tag_name": "android-v0.8.5",
+        "published_at": "2026-11-28T09:32:01Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.5"
+      },
+      {
+        "tag_name": "windows-v0.1.3-alpha",
+        "published_at": "2026-11-28T09:05:04Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.3-alpha"
+      },
+      {
+        "tag_name": "v0.9.2",
+        "published_at": "2026-11-27T08:23:57Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.2"
+      },
+      {
+        "tag_name": "v0.9.1",
+        "published_at": "2026-11-26T08:23:58Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.1"
+      },
+      {
+        "tag_name": "android-v0.8.4",
+        "published_at": "2026-11-26T11:42:51Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.4"
+      },
+      {
+        "tag_name": "v0.9.0",
+        "published_at": "2026-11-25T18:48:50Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.9.0"
+      },
+      {
+        "tag_name": "windows-v0.1.2-alpha",
+        "published_at": "2026-11-25T10:48:53Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.2-alpha"
+      },
+      {
+        "tag_name": "windows-v0.1.1-alpha",
+        "published_at": "2026-11-25T06:47:53Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.1-alpha"
+      },
+      {
+        "tag_name": "windows-v0.1.0-alpha",
+        "published_at": "2026-11-25T05:58:00Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/windows-v0.1.0-alpha"
+      },
+      {
+        "tag_name": "v0.8.16",
+        "published_at": "2026-11-24T15:22:23Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.16"
+      },
+      {
+        "tag_name": "v0.8.15",
+        "published_at": "2026-11-23T16:15:17Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.15"
+      },
+      {
+        "tag_name": "android-v0.8.3",
+        "published_at": "2026-11-23T09:27:53Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.3"
+      },
+      {
+        "tag_name": "v0.8.14",
+        "published_at": "2026-11-21T14:37:47Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.14"
+      },
+      {
+        "tag_name": "v0.8.13",
+        "published_at": "2026-11-18T14:42:31Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.13"
+      },
+      {
+        "tag_name": "v0.8.12",
+        "published_at": "2026-11-17T05:32:15Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.12"
+      },
+      {
+        "tag_name": "android-v0.8.2",
+        "published_at": "2026-11-17T07:40:01Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.2"
+      },
+      {
+        "tag_name": "android-v0.8.1",
+        "published_at": "2026-11-17T06:21:50Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.1"
+      },
+      {
+        "tag_name": "v0.8.11",
+        "published_at": "2026-11-16T06:58:51Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.11"
+      },
+      {
+        "tag_name": "v0.8.10",
+        "published_at": "2026-11-15T16:13:00Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.10"
+      },
+      {
+        "tag_name": "android-v0.8.0",
+        "published_at": "2026-11-15T12:42:38Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.8.0"
+      },
+      {
+        "tag_name": "v0.8.9",
+        "published_at": "2026-11-14T11:06:52Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.9"
+      },
+      {
+        "tag_name": "android-v0.7.6",
+        "published_at": "2026-11-14T15:03:40Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.6"
+      },
+      {
+        "tag_name": "android-v0.7.5",
+        "published_at": "2026-11-14T09:24:16Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.5"
+      },
+      {
+        "tag_name": "v0.8.8",
+        "published_at": "2026-11-12T10:07:49Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.8"
+      },
+      {
+        "tag_name": "v0.8.7",
+        "published_at": "2026-11-11T13:18:10Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.7"
+      },
+      {
+        "tag_name": "android-v0.7.4",
+        "published_at": "2026-11-11T13:56:08Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.4"
+      },
+      {
+        "tag_name": "android-v0.7.3",
+        "published_at": "2026-11-10T06:36:14Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.3"
+      },
+      {
+        "tag_name": "v0.8.6",
+        "published_at": "2026-11-09T19:07:53Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.6"
+      },
+      {
+        "tag_name": "v0.8.5",
+        "published_at": "2026-11-08T14:10:10Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.5"
+      },
+      {
+        "tag_name": "v0.8.4",
+        "published_at": "2026-11-07T09:02:54Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.4"
+      },
+      {
+        "tag_name": "v0.8.3",
+        "published_at": "2026-11-05T10:51:48Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.3"
+      },
+      {
+        "tag_name": "v0.8.2",
+        "published_at": "2026-11-03T18:20:43Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.2"
+      },
+      {
+        "tag_name": "android-v0.7.2",
+        "published_at": "2026-11-03T17:29:42Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.2"
+      },
+      {
+        "tag_name": "v0.8.1",
+        "published_at": "2026-11-01T11:41:07Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.1"
+      },
+      {
+        "tag_name": "v0.8.0",
+        "published_at": "2026-10-30T03:14:51Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.8.0"
+      },
+      {
+        "tag_name": "android-v0.7.1",
+        "published_at": "2026-10-30T00:55:33Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.1"
+      },
+      {
+        "tag_name": "v0.7.1",
+        "published_at": "2026-10-29T10:51:54Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.7.1"
+      },
+      {
+        "tag_name": "v0.7.0",
+        "published_at": "2026-10-28T13:09:07Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.7.0"
+      },
+      {
+        "tag_name": "android-v0.7.0",
+        "published_at": "2026-10-28T12:31:06Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.7.0"
+      },
+      {
+        "tag_name": "v0.6.18",
+        "published_at": "2026-10-26T08:07:46Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.18"
+      },
+      {
+        "tag_name": "android-v0.6.8",
+        "published_at": "2026-10-26T08:03:36Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.8"
+      },
+      {
+        "tag_name": "v0.6.17",
+        "published_at": "2026-10-25T09:59:32Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.17"
+      },
+      {
+        "tag_name": "v0.6.16",
+        "published_at": "2026-10-22T13:34:40Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.16"
+      },
+      {
+        "tag_name": "android-v0.6.7",
+        "published_at": "2026-10-22T12:40:25Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.7"
+      },
+      {
+        "tag_name": "v0.6.15",
+        "published_at": "2026-10-21T14:17:49Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.15"
+      },
+      {
+        "tag_name": "v0.6.14",
+        "published_at": "2026-10-21T06:21:20Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.14"
+      },
+      {
+        "tag_name": "android-v0.6.6",
+        "published_at": "2026-10-21T13:44:20Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.6"
+      },
+      {
+        "tag_name": "v0.6.13",
+        "published_at": "2026-10-19T11:25:31Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.13"
+      },
+      {
+        "tag_name": "v0.6.12",
+        "published_at": "2026-10-18T05:33:12Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.12"
+      },
+      {
+        "tag_name": "v0.6.11",
+        "published_at": "2026-10-17T07:59:49Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.11"
+      },
+      {
+        "tag_name": "android-v0.6.5",
+        "published_at": "2026-10-17T07:26:53Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.5"
+      },
+      {
+        "tag_name": "v0.6.10",
+        "published_at": "2026-10-16T05:29:07Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.10"
+      },
+      {
+        "tag_name": "v0.6.9",
+        "published_at": "2026-10-15T13:31:59Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.9"
+      },
+      {
+        "tag_name": "v0.6.8",
+        "published_at": "2026-10-15T02:48:52Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.8"
+      },
+      {
+        "tag_name": "caddy-component-2.11.7-tencentcloud-0.4.3-r1",
+        "published_at": "2026-10-15T11:37:14Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/caddy-component-2.11.7-tencentcloud-0.4.3-r1"
+      },
+      {
+        "tag_name": "android-v0.6.4",
+        "published_at": "2026-10-15T04:01:58Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.4"
+      },
+      {
+        "tag_name": "v0.6.7",
+        "published_at": "2026-10-14T08:55:19Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.7"
+      },
+      {
+        "tag_name": "v0.6.6",
+        "published_at": "2026-10-14T04:04:33Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.6"
+      },
+      {
+        "tag_name": "v0.6.5",
+        "published_at": "2026-10-13T14:38:58Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.5"
+      },
+      {
+        "tag_name": "v0.6.4",
+        "published_at": "2026-10-12T03:27:05Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.4"
+      },
+      {
+        "tag_name": "android-v0.6.3",
+        "published_at": "2026-10-12T03:39:39Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.3"
+      },
+      {
+        "tag_name": "v0.6.3",
+        "published_at": "2026-10-09T18:42:35Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.3"
+      },
+      {
+        "tag_name": "android-v0.6.2",
+        "published_at": "2026-10-09T18:13:07Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/android-v0.6.2"
+      },
+      {
+        "tag_name": "v0.6.2",
+        "published_at": "2026-10-08T08:56:24Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.2"
+      },
+      {
+        "tag_name": "v0.6.1",
+        "published_at": "2026-10-08T03:18:11Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.1"
+      },
+      {
+        "tag_name": "v0.6.0",
+        "published_at": "2026-10-07T09:23:13Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.6.0"
+      },
+      {
+        "tag_name": "v0.5.5",
+        "published_at": "2026-10-04T02:20:54Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.5.5"
+      },
+      {
+        "tag_name": "v0.5.4",
+        "published_at": "2026-10-02T15:11:50Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.5.4"
+      },
+      {
+        "tag_name": "v0.5.3",
+        "published_at": "2026-10-01T05:08:39Z",
+        "html_url": "https://github.com/saya-ch/dsh-mobile/releases/tag/v0.5.3"
+      }
+    ]
+  },
+  {
+    "repo": "dream-num/dsh-univer-office",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 10,
+    "releases": [
+      {
+        "tag_name": "v0.6.2",
+        "published_at": "2026-11-26T13:48:28Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.6.2"
+      },
+      {
+        "tag_name": "v0.6.1",
+        "published_at": "2026-11-24T15:42:25Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.6.1"
+      },
+      {
+        "tag_name": "v0.6.0",
+        "published_at": "2026-11-24T13:41:14Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.6.0"
+      },
+      {
+        "tag_name": "v0.5.2",
+        "published_at": "2026-11-23T08:27:42Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.5.2"
+      },
+      {
+        "tag_name": "v0.5.1",
+        "published_at": "2026-11-21T08:43:33Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.5.1"
+      },
+      {
+        "tag_name": "v0.5.0",
+        "published_at": "2026-11-18T07:21:40Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.5.0"
+      },
+      {
+        "tag_name": "v0.4.0",
+        "published_at": "2026-11-18T08:23:13Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.4.0"
+      },
+      {
+        "tag_name": "v0.3.9",
+        "published_at": "2026-10-30T07:33:13Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.3.9"
+      },
+      {
+        "tag_name": "v0.3.8",
+        "published_at": "2026-10-29T14:29:37Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.3.8"
+      },
+      {
+        "tag_name": "v0.3.7",
+        "published_at": "2026-10-08T08:41:38Z",
+        "html_url": "https://github.com/dream-num/dsh-univer-office/releases/tag/v0.3.7"
+      }
+    ]
+  },
+  {
+    "repo": "SAOS-3624/dsh-video-storyboard",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 41,
+    "releases": [
+      {
+        "tag_name": "v0.8.1",
+        "published_at": "2026-11-25T05:17:05Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.8.1"
+      },
+      {
+        "tag_name": "v0.8.0",
+        "published_at": "2026-11-24T13:21:07Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.8.0"
+      },
+      {
+        "tag_name": "v0.7.6",
+        "published_at": "2026-11-16T12:04:51Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.6"
+      },
+      {
+        "tag_name": "v0.7.5",
+        "published_at": "2026-11-14T12:53:47Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.5"
+      },
+      {
+        "tag_name": "v0.7.4",
+        "published_at": "2026-11-11T11:38:59Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.4"
+      },
+      {
+        "tag_name": "v0.7.3",
+        "published_at": "2026-11-11T05:50:01Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.3"
+      },
+      {
+        "tag_name": "v0.7.2",
+        "published_at": "2026-11-10T04:34:25Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.2"
+      },
+      {
+        "tag_name": "v0.7.1",
+        "published_at": "2026-11-08T12:02:38Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.1"
+      },
+      {
+        "tag_name": "v0.7.0",
+        "published_at": "2026-11-07T12:57:08Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.7.0"
+      },
+      {
+        "tag_name": "v0.6.9",
+        "published_at": "2026-11-06T15:10:39Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.9"
+      },
+      {
+        "tag_name": "v0.6.8",
+        "published_at": "2026-11-05T18:08:44Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.8"
+      },
+      {
+        "tag_name": "v0.6.7",
+        "published_at": "2026-11-04T11:54:31Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.7"
+      },
+      {
+        "tag_name": "v0.6.6",
+        "published_at": "2026-11-03T18:49:28Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.6"
+      },
+      {
+        "tag_name": "v0.6.5",
+        "published_at": "2026-11-03T04:26:49Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.5"
+      },
+      {
+        "tag_name": "v0.6.4",
+        "published_at": "2026-11-02T15:46:09Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.4"
+      },
+      {
+        "tag_name": "v0.6.2",
+        "published_at": "2026-11-01T15:07:36Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.2"
+      },
+      {
+        "tag_name": "v0.6.1",
+        "published_at": "2026-11-01T14:01:52Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.1"
+      },
+      {
+        "tag_name": "v0.6.0",
+        "published_at": "2026-11-01T05:51:54Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.6.0"
+      },
+      {
+        "tag_name": "v0.5.12",
+        "published_at": "2026-11-01T00:11:53Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.12"
+      },
+      {
+        "tag_name": "v0.5.9",
+        "published_at": "2026-10-31T17:30:10Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.9"
+      },
+      {
+        "tag_name": "v0.5.8",
+        "published_at": "2026-10-31T17:13:34Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.8"
+      },
+      {
+        "tag_name": "v0.5.7",
+        "published_at": "2026-10-31T15:12:57Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.7"
+      },
+      {
+        "tag_name": "v0.5.6",
+        "published_at": "2026-10-31T14:07:39Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.6"
+      },
+      {
+        "tag_name": "v0.5.5",
+        "published_at": "2026-10-31T13:39:21Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.5"
+      },
+      {
+        "tag_name": "v0.5.4",
+        "published_at": "2026-10-30T19:04:23Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.4"
+      },
+      {
+        "tag_name": "v0.5.3",
+        "published_at": "2026-10-30T17:22:17Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.3"
+      },
+      {
+        "tag_name": "v0.5.2",
+        "published_at": "2026-10-30T17:06:44Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.2"
+      },
+      {
+        "tag_name": "v0.5.1",
+        "published_at": "2026-10-30T15:25:28Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.1"
+      },
+      {
+        "tag_name": "v0.5.0",
+        "published_at": "2026-10-30T15:25:29Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.5.0"
+      },
+      {
+        "tag_name": "v0.4.5",
+        "published_at": "2026-10-29T21:54:14Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.5"
+      },
+      {
+        "tag_name": "v0.4.4",
+        "published_at": "2026-10-29T05:30:16Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.4"
+      },
+      {
+        "tag_name": "v0.4.3",
+        "published_at": "2026-10-28T16:47:05Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.3"
+      },
+      {
+        "tag_name": "v0.4.2",
+        "published_at": "2026-10-28T14:11:29Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.2"
+      },
+      {
+        "tag_name": "v0.4.1",
+        "published_at": "2026-10-28T12:09:29Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.1"
+      },
+      {
+        "tag_name": "v0.4.0",
+        "published_at": "2026-10-28T10:30:34Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.4.0"
+      },
+      {
+        "tag_name": "v0.3.1",
+        "published_at": "2026-10-28T05:03:20Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.3.1"
+      },
+      {
+        "tag_name": "v0.3.0",
+        "published_at": "2026-10-27T19:11:54Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.3.0"
+      },
+      {
+        "tag_name": "v0.2.2",
+        "published_at": "2026-10-27T15:34:01Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.2.2"
+      },
+      {
+        "tag_name": "v0.2.1",
+        "published_at": "2026-10-27T09:56:30Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.2.1"
+      },
+      {
+        "tag_name": "v0.2.0",
+        "published_at": "2026-10-27T05:37:55Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.2.0"
+      },
+      {
+        "tag_name": "v0.1.0",
+        "published_at": "2026-10-26T22:20:13Z",
+        "html_url": "https://github.com/SAOS-3624/dsh-video-storyboard/releases/tag/v0.1.0"
+      }
+    ]
+  },
+  {
+    "repo": "xiaoso456/dsh-workflow-lite",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 15,
+    "releases": [
+      {
+        "tag_name": "workflow-lite-v0.12.1",
+        "published_at": "2026-11-29T16:07:00Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.12.1"
+      },
+      {
+        "tag_name": "workflow-lite-v0.12.0",
+        "published_at": "2026-11-29T14:37:21Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.12.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.11.1",
+        "published_at": "2026-11-23T01:39:57Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.11.1"
+      },
+      {
+        "tag_name": "workflow-lite-v0.11.0",
+        "published_at": "2026-11-22T14:14:37Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.11.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.10.0",
+        "published_at": "2026-11-12T02:26:18Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.10.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.9.0",
+        "published_at": "2026-10-31T12:14:24Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.9.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.8.0",
+        "published_at": "2026-10-26T10:01:45Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.8.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.7.0",
+        "published_at": "2026-10-25T15:31:20Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.7.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.6.0",
+        "published_at": "2026-10-20T12:26:37Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.6.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.5.0",
+        "published_at": "2026-10-17T13:11:19Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.5.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.4.0",
+        "published_at": "2026-10-15T13:28:55Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.4.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.3.0",
+        "published_at": "2026-10-14T10:48:16Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.3.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.2.1",
+        "published_at": "2026-10-13T12:13:18Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.2.1"
+      },
+      {
+        "tag_name": "workflow-lite-v0.2.0",
+        "published_at": "2026-10-11T10:33:54Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.2.0"
+      },
+      {
+        "tag_name": "workflow-lite-v0.1.0",
+        "published_at": "2026-10-08T02:32:47Z",
+        "html_url": "https://github.com/xiaoso456/dsh-workflow-lite/releases/tag/workflow-lite-v0.1.0"
+      }
+    ]
+  },
+  {
+    "repo": "Fei-Craft/DS-Bot",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 29,
+    "releases": [
+      {
+        "tag_name": "nightly",
+        "published_at": "2026-11-28T20:13:25Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/nightly"
+      },
+      {
+        "tag_name": "v0.4.3",
+        "published_at": "2026-11-29T22:38:14Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.3"
+      },
+      {
+        "tag_name": "v0.4.2",
+        "published_at": "2026-11-28T05:25:05Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.2"
+      },
+      {
+        "tag_name": "v0.4.1",
+        "published_at": "2026-11-27T14:31:58Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.1"
+      },
+      {
+        "tag_name": "v0.4.0",
+        "published_at": "2026-11-27T09:12:05Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.4.0"
+      },
+      {
+        "tag_name": "v0.3.10",
+        "published_at": "2026-11-22T10:26:03Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.10"
+      },
+      {
+        "tag_name": "v0.3.9",
+        "published_at": "2026-11-21T11:00:44Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.9"
+      },
+      {
+        "tag_name": "v0.3.8",
+        "published_at": "2026-11-16T15:31:13Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.8"
+      },
+      {
+        "tag_name": "v0.3.6",
+        "published_at": "2026-11-12T17:04:34Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.6"
+      },
+      {
+        "tag_name": "v0.3.5",
+        "published_at": "2026-11-11T15:20:36Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.5"
+      },
+      {
+        "tag_name": "v0.3.2",
+        "published_at": "2026-11-09T09:50:35Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.2"
+      },
+      {
+        "tag_name": "v0.3.1",
+        "published_at": "2026-11-07T01:36:25Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.1"
+      },
+      {
+        "tag_name": "v0.3.0",
+        "published_at": "2026-11-06T15:21:16Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.3.0"
+      },
+      {
+        "tag_name": "v0.2.7",
+        "published_at": "2026-11-03T14:30:57Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.7"
+      },
+      {
+        "tag_name": "v0.2.6",
+        "published_at": "2026-11-02T09:26:22Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.6"
+      },
+      {
+        "tag_name": "v0.2.5",
+        "published_at": "2026-11-01T15:17:36Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.5"
+      },
+      {
+        "tag_name": "v0.2.4",
+        "published_at": "2026-10-29T15:26:31Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.4"
+      },
+      {
+        "tag_name": "v0.2.3",
+        "published_at": "2026-10-27T14:05:08Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.3"
+      },
+      {
+        "tag_name": "v0.2.2",
+        "published_at": "2026-10-25T11:16:15Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.2"
+      },
+      {
+        "tag_name": "v0.2.1",
+        "published_at": "2026-10-23T15:23:38Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.1"
+      },
+      {
+        "tag_name": "v0.2.0",
+        "published_at": "2026-10-21T06:11:36Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.2.0"
+      },
+      {
+        "tag_name": "v0.1.7",
+        "published_at": "2026-10-16T14:02:27Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.7"
+      },
+      {
+        "tag_name": "v0.1.6",
+        "published_at": "2026-10-14T16:29:20Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.6"
+      },
+      {
+        "tag_name": "v0.1.5",
+        "published_at": "2026-10-13T14:44:30Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.5"
+      },
+      {
+        "tag_name": "v0.1.4",
+        "published_at": "2026-10-13T07:54:43Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.4"
+      },
+      {
+        "tag_name": "v0.1.3",
+        "published_at": "2026-10-13T02:52:01Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.3"
+      },
+      {
+        "tag_name": "v0.1.2",
+        "published_at": "2026-10-11T09:47:25Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.2"
+      },
+      {
+        "tag_name": "v0.1.1",
+        "published_at": "2026-10-11T08:53:38Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.1"
+      },
+      {
+        "tag_name": "v0.1.0",
+        "published_at": "2026-10-10T15:45:50Z",
+        "html_url": "https://github.com/Fei-Craft/DS-Bot/releases/tag/v0.1.0"
+      }
+    ]
+  },
+  {
+    "repo": "topmindspace/dsh-super-kanban",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 1,
+    "releases": [
+      {
+        "tag_name": "v0.11.1",
+        "published_at": "2026-11-26T05:09:52Z",
+        "html_url": "https://github.com/topmindspace/dsh-super-kanban/releases/tag/v0.11.1"
+      }
+    ]
+  },
+  {
+    "repo": "Tranquillitatis-Lab/dsh-live-compact",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 17,
+    "releases": [
+      {
+        "tag_name": "v1.1.15",
+        "published_at": "2026-11-30T11:31:19Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.15"
+      },
+      {
+        "tag_name": "v1.1.14",
+        "published_at": "2026-11-26T01:34:53Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.14"
+      },
+      {
+        "tag_name": "v1.1.13",
+        "published_at": "2026-11-25T01:45:57Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.13"
+      },
+      {
+        "tag_name": "v1.1.12",
+        "published_at": "2026-11-16T22:24:16Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.12"
+      },
+      {
+        "tag_name": "v1.1.11",
+        "published_at": "2026-11-15T14:55:48Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.11"
+      },
+      {
+        "tag_name": "v1.1.10",
+        "published_at": "2026-11-15T08:34:10Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.10"
+      },
+      {
+        "tag_name": "v1.1.9",
+        "published_at": "2026-11-15T04:58:17Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.9"
+      },
+      {
+        "tag_name": "v1.1.8",
+        "published_at": "2026-11-15T02:16:34Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.8"
+      },
+      {
+        "tag_name": "v1.1.7",
+        "published_at": "2026-11-13T16:05:41Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.7"
+      },
+      {
+        "tag_name": "v1.1.6",
+        "published_at": "2026-11-13T01:56:59Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.6"
+      },
+      {
+        "tag_name": "v1.1.5",
+        "published_at": "2026-11-10T17:07:29Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.5"
+      },
+      {
+        "tag_name": "v1.1.4",
+        "published_at": "2026-11-09T23:59:32Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.4"
+      },
+      {
+        "tag_name": "v1.1.3",
+        "published_at": "2026-11-09T00:53:50Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.3"
+      },
+      {
+        "tag_name": "v1.1.2",
+        "published_at": "2026-11-08T12:06:13Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.2"
+      },
+      {
+        "tag_name": "v1.1.1",
+        "published_at": "2026-11-07T10:08:06Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.1"
+      },
+      {
+        "tag_name": "v1.1.0",
+        "published_at": "2026-11-07T02:54:18Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.1.0"
+      },
+      {
+        "tag_name": "v1.0.9",
+        "published_at": "2026-11-06T07:21:08Z",
+        "html_url": "https://github.com/Tranquillitatis-Lab/dsh-live-compact/releases/tag/v1.0.9"
+      }
+    ]
+  },
+  {
+    "repo": "NightFrost42/dsh-compaction-weave",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 19,
+    "releases": [
+      {
+        "tag_name": "v0.7.0",
+        "published_at": "2026-11-30T03:38:22Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.7.0"
+      },
+      {
+        "tag_name": "v0.6.0",
+        "published_at": "2026-11-28T11:07:03Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.6.0"
+      },
+      {
+        "tag_name": "v0.5.3-hotfix.1",
+        "published_at": "2026-11-24T18:30:07Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.5.3-hotfix.1"
+      },
+      {
+        "tag_name": "v0.5.2",
+        "published_at": "2026-11-24T11:21:44Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.5.2"
+      },
+      {
+        "tag_name": "v0.5.1",
+        "published_at": "2026-11-23T16:37:36Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.5.1"
+      },
+      {
+        "tag_name": "v0.5.0",
+        "published_at": "2026-11-23T12:44:37Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.5.0"
+      },
+      {
+        "tag_name": "v0.4.5",
+        "published_at": "2026-11-23T08:29:16Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.5"
+      },
+      {
+        "tag_name": "v0.4.4",
+        "published_at": "2026-11-22T22:04:14Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.4"
+      },
+      {
+        "tag_name": "v0.4.3",
+        "published_at": "2026-11-22T16:36:36Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.3"
+      },
+      {
+        "tag_name": "v0.4.2",
+        "published_at": "2026-11-22T10:52:35Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.2"
+      },
+      {
+        "tag_name": "v0.4.1",
+        "published_at": "2026-11-22T08:28:48Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.1"
+      },
+      {
+        "tag_name": "v0.4.0",
+        "published_at": "2026-11-22T00:59:58Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.4.0"
+      },
+      {
+        "tag_name": "v0.3.4",
+        "published_at": "2026-11-21T10:37:10Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.4"
+      },
+      {
+        "tag_name": "v0.3.3",
+        "published_at": "2026-11-21T06:34:15Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.3"
+      },
+      {
+        "tag_name": "v0.3.2",
+        "published_at": "2026-11-19T13:20:06Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.2"
+      },
+      {
+        "tag_name": "v0.3.2-rc.4",
+        "published_at": "2026-11-16T22:47:37Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.2-rc.4"
+      },
+      {
+        "tag_name": "v0.3.2-rc.3",
+        "published_at": "2026-11-14T10:31:08Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.2-rc.3"
+      },
+      {
+        "tag_name": "v0.3.2-rc.2",
+        "published_at": "2026-11-14T02:16:10Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.2-rc.2"
+      },
+      {
+        "tag_name": "v0.3.2-rc.1",
+        "published_at": "2026-11-10T21:12:09Z",
+        "html_url": "https://github.com/NightFrost42/dsh-compaction-weave/releases/tag/v0.3.2-rc.1"
+      }
+    ]
+  },
+  {
+    "repo": "wm-1688/dsh-workbench",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 0,
+    "releases": []
+  },
+  {
+    "repo": "copylee711/dsh-office",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 0,
+    "releases": []
+  },
+  {
+    "repo": "PerryLink/dsh-research-report",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 19,
+    "releases": [
+      {
+        "tag_name": "v0.4.5",
+        "published_at": "2026-11-23T05:18:04Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.4.5"
+      },
+      {
+        "tag_name": "v0.4.4",
+        "published_at": "2026-11-22T08:15:29Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.4.4"
+      },
+      {
+        "tag_name": "v0.4.3",
+        "published_at": "2026-11-19T04:37:07Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.4.3"
+      },
+      {
+        "tag_name": "v0.4.1",
+        "published_at": "2026-11-13T00:43:39Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.4.1"
+      },
+      {
+        "tag_name": "v0.4.0",
+        "published_at": "2026-11-10T12:44:43Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.4.0"
+      },
+      {
+        "tag_name": "v0.3.32",
+        "published_at": "2026-11-05T05:08:23Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.32"
+      },
+      {
+        "tag_name": "v0.3.30",
+        "published_at": "2026-10-22T13:54:37Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.30"
+      },
+      {
+        "tag_name": "v0.3.29",
+        "published_at": "2026-10-19T11:13:58Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.29"
+      },
+      {
+        "tag_name": "v0.3.27",
+        "published_at": "2026-10-18T16:56:14Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.27"
+      },
+      {
+        "tag_name": "v0.3.26",
+        "published_at": "2026-10-18T16:53:32Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.26"
+      },
+      {
+        "tag_name": "v0.3.25",
+        "published_at": "2026-10-18T16:47:37Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.25"
+      },
+      {
+        "tag_name": "v0.3.24",
+        "published_at": "2026-10-18T14:27:38Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.24"
+      },
+      {
+        "tag_name": "v0.3.23",
+        "published_at": "2026-10-18T09:41:30Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.23"
+      },
+      {
+        "tag_name": "v0.3.22",
+        "published_at": "2026-10-10T01:08:03Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.22"
+      },
+      {
+        "tag_name": "v0.3.21",
+        "published_at": "2026-10-05T17:31:53Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.21"
+      },
+      {
+        "tag_name": "v0.3.20",
+        "published_at": "2026-10-05T14:23:29Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.20"
+      },
+      {
+        "tag_name": "v0.3.19",
+        "published_at": "2026-10-05T11:08:35Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.19"
+      },
+      {
+        "tag_name": "v0.3.18",
+        "published_at": "2026-10-05T10:33:51Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.18"
+      },
+      {
+        "tag_name": "v0.3.17",
+        "published_at": "2026-10-04T17:26:23Z",
+        "html_url": "https://github.com/PerryLink/dsh-research-report/releases/tag/v0.3.17"
+      }
+    ]
+  },
+  {
+    "repo": "PerryLink/dsh-autotier",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 15,
+    "releases": [
+      {
+        "tag_name": "v0.2.24",
+        "published_at": "2026-11-22T16:55:07Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.24"
+      },
+      {
+        "tag_name": "v0.2.23",
+        "published_at": "2026-11-22T07:52:33Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.23"
+      },
+      {
+        "tag_name": "v0.2.22",
+        "published_at": "2026-11-18T15:11:50Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.22"
+      },
+      {
+        "tag_name": "v0.2.21",
+        "published_at": "2026-11-05T05:24:28Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.21"
+      },
+      {
+        "tag_name": "v0.2.20",
+        "published_at": "2026-10-31T16:55:07Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.20"
+      },
+      {
+        "tag_name": "v0.2.19",
+        "published_at": "2026-10-18T14:09:36Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.19"
+      },
+      {
+        "tag_name": "v0.2.18",
+        "published_at": "2026-10-18T08:15:13Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.18"
+      },
+      {
+        "tag_name": "v0.2.16",
+        "published_at": "2026-10-10T00:59:48Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.16"
+      },
+      {
+        "tag_name": "v0.2.15",
+        "published_at": "2026-10-05T17:37:48Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.15"
+      },
+      {
+        "tag_name": "v0.2.14",
+        "published_at": "2026-10-05T17:31:55Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.14"
+      },
+      {
+        "tag_name": "v0.2.13",
+        "published_at": "2026-10-05T14:23:03Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.13"
+      },
+      {
+        "tag_name": "v0.2.12",
+        "published_at": "2026-10-05T11:06:38Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.12"
+      },
+      {
+        "tag_name": "v0.2.11",
+        "published_at": "2026-10-05T10:20:43Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.11"
+      },
+      {
+        "tag_name": "v0.2.10",
+        "published_at": "2026-10-05T06:32:14Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.10"
+      },
+      {
+        "tag_name": "v0.2.9",
+        "published_at": "2026-10-04T17:27:07Z",
+        "html_url": "https://github.com/PerryLink/dsh-autotier/releases/tag/v0.2.9"
+      }
+    ]
+  },
+  {
+    "repo": "PerryLink/dsh-docx-redline",
+    "status": "ok",
+    "pages": 1,
+    "window_count": 16,
+    "releases": [
+      {
+        "tag_name": "v0.2.2",
+        "published_at": "2026-11-22T16:16:24Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.2.2"
+      },
+      {
+        "tag_name": "v0.2.1",
+        "published_at": "2026-11-22T09:22:15Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.2.1"
+      },
+      {
+        "tag_name": "v0.2.0",
+        "published_at": "2026-11-13T11:37:30Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.2.0"
+      },
+      {
+        "tag_name": "v0.1.1",
+        "published_at": "2026-11-04T12:15:37Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.1"
+      },
+      {
+        "tag_name": "v0.1.0",
+        "published_at": "2026-11-02T15:54:43Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.14",
+        "published_at": "2026-11-02T12:55:01Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.14"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.13",
+        "published_at": "2026-11-02T05:42:56Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.13"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.12",
+        "published_at": "2026-11-02T04:47:00Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.12"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.9",
+        "published_at": "2026-11-01T06:48:54Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.9"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.8",
+        "published_at": "2026-11-01T04:33:12Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.8"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.11",
+        "published_at": "2026-11-01T13:33:23Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.11"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.10",
+        "published_at": "2026-11-01T11:50:14Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.10"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.7",
+        "published_at": "2026-10-31T17:05:30Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.7"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.6",
+        "published_at": "2026-10-31T16:00:40Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.6"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.5",
+        "published_at": "2026-10-31T14:24:13Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.5"
+      },
+      {
+        "tag_name": "v0.1.0-alpha.4",
+        "published_at": "2026-10-31T13:56:22Z",
+        "html_url": "https://github.com/PerryLink/dsh-docx-redline/releases/tag/v0.1.0-alpha.4"
+      }
+    ]
+  }
+]
