@@ -1,94 +1,92 @@
 {
-  "2026-10": {
-    "repos": 8074,
-    "families": {
-      "engineering-and-delivery": 1683,
-      "market-and-skills": 401,
-      "visual-and-media": 255,
-      "knowledge-and-context": 664,
-      "model-and-provider": 1301,
-      "unclassified-or-low-signal": 1236,
-      "workflow-and-agents": 106,
-      "ui-and-theme": 451,
-      "client-and-shell": 879,
-      "search-and-web": 454,
-      "security-and-remote": 197,
-      "communication-and-notify": 163,
-      "fun-and-novelty": 71,
-      "documents-and-office": 188,
-      "vertical-domain": 25
+  "anchor": "2026-12-05T14:16:33Z",
+  "months": {
+    "2026-10": {
+      "active_starred": 426,
+      "classification": {
+        "adapted": 1,
+        "native": 8127,
+        "unclassified": 16,
+        "unrelated": 175
+      },
+      "content_families": {
+        "client-and-shell": 899,
+        "communication-and-notify": 165,
+        "documents-and-office": 198,
+        "engineering-and-delivery": 1734,
+        "fun-and-novelty": 71,
+        "knowledge-and-context": 688,
+        "market-and-skills": 417,
+        "model-and-provider": 1328,
+        "search-and-web": 470,
+        "security-and-remote": 203,
+        "ui-and-theme": 457,
+        "unclassified-or-low-signal": 1286,
+        "vertical-domain": 27,
+        "visual-and-media": 266,
+        "workflow-and-agents": 110
+      },
+      "enumerated": 8319,
+      "native": 8127,
+      "native_active": 535,
+      "native_active_starred": 408,
+      "npm_published": 325,
+      "productive_candidates": 407,
+      "productivity_categories": {
+        "communication-collaboration": 9,
+        "documents-office": 50,
+        "engineering-delivery": 156,
+        "knowledge-research": 35,
+        "model-cost": 55,
+        "security-access": 72,
+        "visual-production": 25,
+        "workflow-automation": 5
+      },
+      "with_either_channel": 378,
+      "with_release": 340
     },
-    "signals": {
-      "模型路由": {
-        "repos": 307,
-        "owners": 281
+    "2026-11": {
+      "active_starred": 640,
+      "classification": {
+        "native": 10505,
+        "unclassified": 13,
+        "unrelated": 224
       },
-      "上下文压缩": {
-        "repos": 24,
-        "owners": 24
+      "content_families": {
+        "client-and-shell": 898,
+        "communication-and-notify": 227,
+        "documents-and-office": 256,
+        "engineering-and-delivery": 2278,
+        "fun-and-novelty": 84,
+        "knowledge-and-context": 992,
+        "market-and-skills": 517,
+        "model-and-provider": 1490,
+        "search-and-web": 629,
+        "security-and-remote": 283,
+        "ui-and-theme": 674,
+        "unclassified-or-low-signal": 1897,
+        "vertical-domain": 20,
+        "visual-and-media": 340,
+        "workflow-and-agents": 157
       },
-      "协作派工": {
-        "repos": 35,
-        "owners": 34
+      "enumerated": 10742,
+      "native": 10505,
+      "native_active": 1120,
+      "native_active_starred": 610,
+      "npm_published": 428,
+      "productive_candidates": 608,
+      "productivity_categories": {
+        "communication-collaboration": 11,
+        "documents-office": 53,
+        "engineering-delivery": 231,
+        "knowledge-research": 58,
+        "model-cost": 87,
+        "security-access": 101,
+        "visual-production": 53,
+        "workflow-automation": 14
       },
-      "任务看板": {
-        "repos": 18,
-        "owners": 18
-      },
-      "内容生产": {
-        "repos": 16,
-        "owners": 16
-      },
-      "审查测试": {
-        "repos": 8,
-        "owners": 8
-      }
-    }
-  },
-  "2026-11": {
-    "repos": 10461,
-    "families": {
-      "engineering-and-delivery": 2220,
-      "unclassified-or-low-signal": 1842,
-      "ui-and-theme": 669,
-      "search-and-web": 604,
-      "workflow-and-agents": 151,
-      "knowledge-and-context": 956,
-      "documents-and-office": 246,
-      "client-and-shell": 881,
-      "model-and-provider": 1464,
-      "market-and-skills": 501,
-      "communication-and-notify": 220,
-      "visual-and-media": 327,
-      "security-and-remote": 278,
-      "fun-and-novelty": 83,
-      "vertical-domain": 19
-    },
-    "signals": {
-      "模型路由": {
-        "repos": 272,
-        "owners": 267
-      },
-      "上下文压缩": {
-        "repos": 50,
-        "owners": 47
-      },
-      "协作派工": {
-        "repos": 49,
-        "owners": 49
-      },
-      "任务看板": {
-        "repos": 37,
-        "owners": 36
-      },
-      "内容生产": {
-        "repos": 35,
-        "owners": 29
-      },
-      "审查测试": {
-        "repos": 15,
-        "owners": 15
-      }
+      "with_either_channel": 558,
+      "with_release": 455
     }
   }
 }

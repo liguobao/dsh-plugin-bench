@@ -1,28 +1,43 @@
-"""Reproduce the Oct/Nov repository and owner counts in the trends article."""
+"""Compare creation cohorts using the existing dsh-plugin-bench audit results."""
 import json
-import re
 from collections import Counter
 from pathlib import Path
 
-snapshot = Path(__file__).resolve().parent
-patterns = {
-    '模型路由': r'provider|路由|模型接入|模型渠道',
-    '上下文压缩': r'上下文压缩|压缩上下文|context comp(?:ress|act)|live.compact',
-    '协作派工': r'多智能体|multi.agent|多\s*agent|agent 协作|multi.bot',
-    '任务看板': r'任务看板|任务卡|任务面板|kanban|任务追踪|任务跟踪',
-    '内容生产': r'公众号|自媒体|分镜|视频剪辑|内容生产',
-    '审查测试': r'代码审查|代码审阅|code review|回归测试|regression test|单元测试|unit test',
-}
-native = {r['repo'] for r in map(json.loads, (snapshot/'native_plugins.jsonl').read_text().split('\n')[:-1])}
-with (snapshot/'repos.jsonl').open() as source:
-    repos = [r for r in map(json.loads, source) if r['repo'] in native and not r['fork'] and not r['archived']]
-families = {r['repo']: r['content_family'] for r in json.loads((snapshot/'plugin_landscape.json').read_text())['records']}
-output = {}
-for month in ('2026-10', '2026-11'):
-    cohort = [r for r in repos if r['created'].startswith(month)]
-    signals = {}
-    for name, pattern in patterns.items():
-        matched = [r for r in cohort if re.search(pattern, r['repo']+' '+(r['desc'] or ''), re.I)]
-        signals[name] = {'repos': len(matched), 'owners': len({r['repo'].split('/')[0] for r in matched})}
-    output[month] = {'repos': len(cohort), 'families': Counter(families[r['repo']] for r in cohort), 'signals': signals}
-print(json.dumps(output, ensure_ascii=False, indent=2))
+SNAPSHOT = Path(__file__).resolve().parent
+
+
+def read_json(name):
+    return json.loads((SNAPSHOT / name).read_text(encoding="utf-8"))
+
+
+def main():
+    with (SNAPSHOT / "repos.jsonl").open(encoding="utf-8") as source:
+        metadata = {row["repo"]: row for row in map(json.loads, source)}
+    landscape = read_json("plugin_landscape.json")["records"]
+    productive = {row["repo"]: row for row in read_json("productivity_analysis.json")["all"]}
+    anchor = read_json("audit_summary.json")["snapshot"]["anchor"]
+    result = {"anchor": anchor, "months": {}}
+    for month in ("2026-10", "2026-11"):
+        cohort = [row for row in landscape if metadata[row["repo"]]["created"].startswith(month)]
+        native = [row for row in cohort if row["classification"] == "native"]
+        active = [row for row in cohort if row["active_starred"]]
+        tools = [productive[row["repo"]] for row in cohort if row["repo"] in productive]
+        result["months"][month] = {
+            "enumerated": len(cohort),
+            "classification": Counter(row["classification"] for row in cohort),
+            "content_families": Counter(row["content_family"] for row in cohort),
+            "native": len(native),
+            "native_active": sum(row["pushed"] >= anchor for row in native),
+            "active_starred": len(active),
+            "native_active_starred": sum(row["classification"] == "native" for row in active),
+            "productive_candidates": len(tools),
+            "productivity_categories": Counter(row["category"] for row in tools),
+            "with_release": sum(row["has_release"] for row in tools),
+            "npm_published": sum(row["npm_published"] for row in tools),
+            "with_either_channel": sum(row["has_release"] or row["npm_published"] for row in tools),
+        }
+    print(json.dumps(result, indent=2, ensure_ascii=False, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()
