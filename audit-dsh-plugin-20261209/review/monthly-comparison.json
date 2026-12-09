@@ -1,6 +1,14 @@
 {
   "snapshot_date": "2026-12-09",
   "window_utc": [
+    "2026-08-01T00:00:00Z",
+    "2026-12-01T00:00:00Z"
+  ],
+  "comparison_months": [
+    "2026-10",
+    "2026-11"
+  ],
+  "release_evidence_window_utc": [
     "2026-10-01T00:00:00Z",
     "2026-12-01T00:00:00Z"
   ],
@@ -12,9 +20,164 @@
     "engineering": "Generic build/test/verify vocabulary over-merges this category; do not interpret as precise demand share."
   },
   "months": {
+    "2026-08": {
+      "enumerated": 12169,
+      "native": 11861,
+      "native_families": {
+        "unclassified-or-low-signal": 2611,
+        "knowledge-and-context": 731,
+        "market-and-skills": 553,
+        "engineering-and-delivery": 2680,
+        "client-and-shell": 1062,
+        "security-and-remote": 343,
+        "model-and-provider": 1504,
+        "search-and-web": 719,
+        "communication-and-notify": 201,
+        "workflow-and-agents": 157,
+        "visual-and-media": 443,
+        "ui-and-theme": 526,
+        "fun-and-novelty": 106,
+        "documents-and-office": 189,
+        "vertical-domain": 36
+      },
+      "native_owner_accounts": 6966,
+      "native_top_owner_accounts": [
+        [
+          "uckkk",
+          1211
+        ],
+        [
+          "xby-skill",
+          159
+        ],
+        [
+          "omdsh-dev",
+          85
+        ],
+        [
+          "dsh-external",
+          61
+        ],
+        [
+          "dongsheng123132",
+          43
+        ],
+        [
+          "PerryLink",
+          38
+        ],
+        [
+          "jonah791",
+          33
+        ],
+        [
+          "173787247",
+          31
+        ],
+        [
+          "JohnXu22786",
+          23
+        ],
+        [
+          "HuanLinOTO",
+          20
+        ]
+      ],
+      "native_snapshot_anchor_starred": 477,
+      "native_created_and_last_pushed_same_utc_day": 4205,
+      "native_snapshot_stars_ge_1": 6988,
+      "native_snapshot_stars_ge_10": 1271,
+      "enumerated_mom_pct": null
+    },
+    "2026-09": {
+      "enumerated": 4038,
+      "native": 3872,
+      "native_families": {
+        "model-and-provider": 699,
+        "engineering-and-delivery": 885,
+        "client-and-shell": 342,
+        "unclassified-or-low-signal": 582,
+        "fun-and-novelty": 23,
+        "market-and-skills": 175,
+        "knowledge-and-context": 293,
+        "security-and-remote": 109,
+        "workflow-and-agents": 65,
+        "communication-and-notify": 66,
+        "documents-and-office": 82,
+        "search-and-web": 256,
+        "ui-and-theme": 201,
+        "visual-and-media": 87,
+        "vertical-domain": 7
+      },
+      "native_owner_accounts": 2764,
+      "native_top_owner_accounts": [
+        [
+          "173787247",
+          40
+        ],
+        [
+          "jonah791",
+          31
+        ],
+        [
+          "GooDAnDReaDY",
+          20
+        ],
+        [
+          "121212165",
+          18
+        ],
+        [
+          "weibaohui",
+          17
+        ],
+        [
+          "Ln1m",
+          17
+        ],
+        [
+          "drscrewdriver",
+          16
+        ],
+        [
+          "leolee9086",
+          14
+        ],
+        [
+          "zhengjy01",
+          14
+        ],
+        [
+          "PerryLink",
+          12
+        ]
+      ],
+      "native_snapshot_anchor_starred": 239,
+      "native_created_and_last_pushed_same_utc_day": 893,
+      "native_snapshot_stars_ge_1": 2071,
+      "native_snapshot_stars_ge_10": 254,
+      "enumerated_mom_pct": -66.81732270523462
+    },
     "2026-10": {
       "enumerated": 8319,
       "native": 8126,
+      "native_families": {
+        "engineering-and-delivery": 1694,
+        "client-and-shell": 887,
+        "market-and-skills": 403,
+        "workflow-and-agents": 107,
+        "knowledge-and-context": 667,
+        "model-and-provider": 1311,
+        "unclassified-or-low-signal": 1242,
+        "visual-and-media": 255,
+        "ui-and-theme": 453,
+        "search-and-web": 454,
+        "security-and-remote": 199,
+        "communication-and-notify": 162,
+        "fun-and-novelty": 72,
+        "documents-and-office": 189,
+        "vertical-domain": 31
+      },
       "native_owner_accounts": 5853,
       "native_top_owner_accounts": [
         [
@@ -58,13 +221,32 @@
           13
         ]
       ],
+      "native_snapshot_anchor_starred": 407,
       "native_created_and_last_pushed_same_utc_day": 2496,
       "native_snapshot_stars_ge_1": 3719,
-      "native_snapshot_stars_ge_10": 362
+      "native_snapshot_stars_ge_10": 362,
+      "enumerated_mom_pct": 106.01783060921247
     },
     "2026-11": {
       "enumerated": 10742,
       "native": 10505,
+      "native_families": {
+        "engineering-and-delivery": 2230,
+        "unclassified-or-low-signal": 1843,
+        "workflow-and-agents": 156,
+        "search-and-web": 610,
+        "knowledge-and-context": 961,
+        "documents-and-office": 247,
+        "client-and-shell": 882,
+        "model-and-provider": 1474,
+        "ui-and-theme": 670,
+        "market-and-skills": 502,
+        "communication-and-notify": 220,
+        "visual-and-media": 328,
+        "security-and-remote": 278,
+        "fun-and-novelty": 84,
+        "vertical-domain": 20
+      },
       "native_owner_accounts": 7545,
       "native_top_owner_accounts": [
         [
@@ -108,15 +290,29 @@
           21
         ]
       ],
+      "native_snapshot_anchor_starred": 610,
       "native_created_and_last_pushed_same_utc_day": 3757,
       "native_snapshot_stars_ge_1": 3700,
-      "native_snapshot_stars_ge_10": 171
+      "native_snapshot_stars_ge_10": 171,
+      "enumerated_mom_pct": 29.126096886645026
     }
   },
   "families": [
     {
       "family": "engineering-and-delivery",
       "snapshot_native": 7837,
+      "created_by_month": {
+        "2026-08": 2680,
+        "2026-09": 885,
+        "2026-10": 1694,
+        "2026-11": 2230
+      },
+      "share_pct_by_month": {
+        "2026-08": 22.59505943849591,
+        "2026-09": 22.856404958677686,
+        "2026-10": 20.846665025842974,
+        "2026-11": 21.22798667301285
+      },
       "oct_created": 1694,
       "nov_created": 2230,
       "count_change_pct": 31.641086186540733,
@@ -128,6 +324,18 @@
     {
       "family": "unclassified-or-low-signal",
       "snapshot_native": 6564,
+      "created_by_month": {
+        "2026-08": 2611,
+        "2026-09": 582,
+        "2026-10": 1242,
+        "2026-11": 1843
+      },
+      "share_pct_by_month": {
+        "2026-08": 22.01332096787792,
+        "2026-09": 15.030991735537192,
+        "2026-10": 15.284272704897859,
+        "2026-11": 17.5440266539743
+      },
       "oct_created": 1242,
       "nov_created": 1843,
       "count_change_pct": 48.38969404186795,
@@ -139,6 +347,18 @@
     {
       "family": "model-and-provider",
       "snapshot_native": 5244,
+      "created_by_month": {
+        "2026-08": 1504,
+        "2026-09": 699,
+        "2026-10": 1311,
+        "2026-11": 1474
+      },
+      "share_pct_by_month": {
+        "2026-08": 12.68021246100666,
+        "2026-09": 18.05268595041322,
+        "2026-10": 16.133398966281074,
+        "2026-11": 14.031413612565444
+      },
       "oct_created": 1311,
       "nov_created": 1474,
       "count_change_pct": 12.433257055682677,
@@ -150,6 +370,18 @@
     {
       "family": "client-and-shell",
       "snapshot_native": 3293,
+      "created_by_month": {
+        "2026-08": 1062,
+        "2026-09": 342,
+        "2026-10": 887,
+        "2026-11": 882
+      },
+      "share_pct_by_month": {
+        "2026-08": 8.953713852120394,
+        "2026-09": 8.832644628099173,
+        "2026-10": 10.915579620969726,
+        "2026-11": 8.396001903855307
+      },
       "oct_created": 887,
       "nov_created": 882,
       "count_change_pct": -0.5636978579481422,
@@ -161,6 +393,18 @@
     {
       "family": "knowledge-and-context",
       "snapshot_native": 2800,
+      "created_by_month": {
+        "2026-08": 731,
+        "2026-09": 293,
+        "2026-10": 667,
+        "2026-11": 961
+      },
+      "share_pct_by_month": {
+        "2026-08": 6.163055391619594,
+        "2026-09": 7.567148760330579,
+        "2026-10": 8.208220526704405,
+        "2026-11": 9.14802475011899
+      },
       "oct_created": 667,
       "nov_created": 961,
       "count_change_pct": 44.07796101949026,
@@ -172,6 +416,18 @@
     {
       "family": "search-and-web",
       "snapshot_native": 2135,
+      "created_by_month": {
+        "2026-08": 719,
+        "2026-09": 256,
+        "2026-10": 454,
+        "2026-11": 610
+      },
+      "share_pct_by_month": {
+        "2026-08": 6.06188348368603,
+        "2026-09": 6.6115702479338845,
+        "2026-10": 5.587004676347526,
+        "2026-11": 5.806758686339839
+      },
       "oct_created": 454,
       "nov_created": 610,
       "count_change_pct": 34.36123348017621,
@@ -183,6 +439,18 @@
     {
       "family": "ui-and-theme",
       "snapshot_native": 1957,
+      "created_by_month": {
+        "2026-08": 526,
+        "2026-09": 201,
+        "2026-10": 453,
+        "2026-11": 670
+      },
+      "share_pct_by_month": {
+        "2026-08": 4.434701964421213,
+        "2026-09": 5.191115702479339,
+        "2026-10": 5.57469849864632,
+        "2026-11": 6.37791527843884
+      },
       "oct_created": 453,
       "nov_created": 670,
       "count_change_pct": 47.90286975717439,
@@ -194,6 +462,18 @@
     {
       "family": "market-and-skills",
       "snapshot_native": 1735,
+      "created_by_month": {
+        "2026-08": 553,
+        "2026-09": 175,
+        "2026-10": 403,
+        "2026-11": 502
+      },
+      "share_pct_by_month": {
+        "2026-08": 4.662338757271731,
+        "2026-09": 4.519628099173554,
+        "2026-10": 4.95938961358602,
+        "2026-11": 4.778676820561637
+      },
       "oct_created": 403,
       "nov_created": 502,
       "count_change_pct": 24.56575682382134,
@@ -205,6 +485,18 @@
     {
       "family": "visual-and-media",
       "snapshot_native": 1162,
+      "created_by_month": {
+        "2026-08": 443,
+        "2026-09": 87,
+        "2026-10": 255,
+        "2026-11": 328
+      },
+      "share_pct_by_month": {
+        "2026-08": 3.7349296012140627,
+        "2026-09": 2.2469008264462813,
+        "2026-10": 3.1380753138075312,
+        "2026-11": 3.122322703474536
+      },
       "oct_created": 255,
       "nov_created": 328,
       "count_change_pct": 28.627450980392165,
@@ -216,6 +508,18 @@
     {
       "family": "security-and-remote",
       "snapshot_native": 964,
+      "created_by_month": {
+        "2026-08": 343,
+        "2026-09": 109,
+        "2026-10": 199,
+        "2026-11": 278
+      },
+      "share_pct_by_month": {
+        "2026-08": 2.891830368434365,
+        "2026-09": 2.815082644628099,
+        "2026-10": 2.448929362539995,
+        "2026-11": 2.646358876725369
+      },
       "oct_created": 199,
       "nov_created": 278,
       "count_change_pct": 39.69849246231156,
@@ -227,6 +531,18 @@
     {
       "family": "documents-and-office",
       "snapshot_native": 749,
+      "created_by_month": {
+        "2026-08": 189,
+        "2026-09": 82,
+        "2026-10": 189,
+        "2026-11": 247
+      },
+      "share_pct_by_month": {
+        "2026-08": 1.5934575499536294,
+        "2026-09": 2.1177685950413223,
+        "2026-10": 2.325867585527935,
+        "2026-11": 2.3512613041408854
+      },
       "oct_created": 189,
       "nov_created": 247,
       "count_change_pct": 30.687830687830697,
@@ -238,6 +554,18 @@
     {
       "family": "communication-and-notify",
       "snapshot_native": 679,
+      "created_by_month": {
+        "2026-08": 201,
+        "2026-09": 66,
+        "2026-10": 162,
+        "2026-11": 220
+      },
+      "share_pct_by_month": {
+        "2026-08": 1.6946294578871934,
+        "2026-09": 1.7045454545454544,
+        "2026-10": 1.9936007875953727,
+        "2026-11": 2.094240837696335
+      },
       "oct_created": 162,
       "nov_created": 220,
       "count_change_pct": 35.802469135802475,
@@ -249,6 +577,18 @@
     {
       "family": "workflow-and-agents",
       "snapshot_native": 520,
+      "created_by_month": {
+        "2026-08": 157,
+        "2026-09": 65,
+        "2026-10": 107,
+        "2026-11": 156
+      },
+      "share_pct_by_month": {
+        "2026-08": 1.323665795464126,
+        "2026-09": 1.6787190082644627,
+        "2026-10": 1.3167610140290427,
+        "2026-11": 1.4850071394574011
+      },
       "oct_created": 107,
       "nov_created": 156,
       "count_change_pct": 45.79439252336448,
@@ -260,6 +600,18 @@
     {
       "family": "fun-and-novelty",
       "snapshot_native": 294,
+      "created_by_month": {
+        "2026-08": 106,
+        "2026-09": 23,
+        "2026-10": 72,
+        "2026-11": 84
+      },
+      "share_pct_by_month": {
+        "2026-08": 0.89368518674648,
+        "2026-09": 0.59400826446281,
+        "2026-10": 0.8860447944868325,
+        "2026-11": 0.7996192289386007
+      },
       "oct_created": 72,
       "nov_created": 84,
       "count_change_pct": 16.666666666666675,
@@ -271,6 +623,18 @@
     {
       "family": "vertical-domain",
       "snapshot_native": 97,
+      "created_by_month": {
+        "2026-08": 36,
+        "2026-09": 7,
+        "2026-10": 31,
+        "2026-11": 20
+      },
+      "share_pct_by_month": {
+        "2026-08": 0.30351572380069136,
+        "2026-09": 0.18078512396694216,
+        "2026-10": 0.38149150873738613,
+        "2026-11": 0.19038553069966682
+      },
       "oct_created": 31,
       "nov_created": 20,
       "count_change_pct": -35.483870967741936,
@@ -283,6 +647,7 @@
   "inputs_sha256": {
     "repos.jsonl": "d01da17b6c920b76026fca2ac75d231ed593ac5ff6ea34ad66596c6ec4ca9193",
     "classification.jsonl": "aa543f4f4e6eaaf09a8a6ece23da61fe903382709400eb02ebc39e9ad03096d0",
+    "plugin_landscape.json": "338345b021e7c6cb25d2f7d0a740400388f40668706dbd3b920482995dba5702",
     "review/readme-review.jsonl": "99882c8770fd3d3475fe0e9d46ef05e20f1ef5f216495f71784d30f8980bdef4",
     "review/review-summary.json": "61312998efd4514aae0118e12ce4214daefacb7bd1feb4503c2f8d5b2c5ad869"
   }
