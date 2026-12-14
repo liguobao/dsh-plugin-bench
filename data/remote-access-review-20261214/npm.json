@@ -1,0 +1,930 @@
+[
+  {
+    "package": "ds-harness-remote",
+    "source": "https://registry.npmjs.org/ds-harness-remote",
+    "fetched_at": "2026-12-13T18:09:10.310043+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.6.11"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.6.11",
+        "published_at": "2026-12-13T10:28:20.653Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/liguobao/ds-harness-remote.git",
+          "type": "git",
+          "directory": "packages/plugin"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-plugin-tether",
+    "source": "https://registry.npmjs.org/dsh-plugin-tether",
+    "fetched_at": "2026-12-13T18:09:10.310362+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.2.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.2.2",
+        "published_at": "2026-12-07T03:17:35.680Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/zexadev/dsh-tether.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-zen-remote",
+    "source": "https://registry.npmjs.org/dsh-zen-remote",
+    "fetched_at": "2026-12-13T18:09:10.310511+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "3.1.1"
+    },
+    "versions": {
+      "latest": {
+        "version": "3.1.1",
+        "published_at": "2026-12-13T12:33:00.566Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/KyoMio/dsh-zen-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-pocket",
+    "source": "https://registry.npmjs.org/dsh-pocket",
+    "fetched_at": "2026-12-13T18:09:10.310666+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "2.13.3"
+    },
+    "versions": {
+      "latest": {
+        "version": "2.13.3",
+        "published_at": "2026-12-06T15:17:16.890Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/shaobeichen/dsh-pocket.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-mobile",
+    "source": "https://registry.npmjs.org/dsh-mobile",
+    "fetched_at": "2026-12-13T18:09:10.310839+00:00",
+    "ok": true,
+    "dist_tags": {
+      "next": "0.1.0-alpha.24",
+      "alpha": "0.1.0-alpha.36",
+      "latest": "0.9.16"
+    },
+    "versions": {
+      "next": {
+        "version": "0.1.0-alpha.24",
+        "published_at": "2026-08-17T18:03:51.176Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/saya-ch/dsh-mobile.git",
+          "type": "git"
+        }
+      },
+      "latest": {
+        "version": "0.9.16",
+        "published_at": "2026-12-12T14:14:53.819Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/saya-ch/dsh-mobile.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@wenbin_wb/dsh-bridge",
+    "source": "https://registry.npmjs.org/@wenbin_wb%2Fdsh-bridge",
+    "fetched_at": "2026-12-13T18:09:10.310990+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "2.17.12"
+    },
+    "versions": {
+      "latest": {
+        "version": "2.17.12",
+        "published_at": "2026-12-09T10:18:24.005Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/wenbin-wb/dsh-bridge.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@uumit-ai/dsh-uumit-remote",
+    "source": "https://registry.npmjs.org/@uumit-ai%2Fdsh-uumit-remote",
+    "fetched_at": "2026-12-13T18:09:10.311129+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.1.0-beta.5",
+      "beta": "0.1.0-beta.5"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.0-beta.5",
+        "published_at": "2026-12-05T12:24:12.150Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/uumit-ai/dsh-uumit-remote.git",
+          "type": "git"
+        }
+      },
+      "beta": {
+        "version": "0.1.0-beta.5",
+        "published_at": "2026-12-05T12:24:12.150Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/uumit-ai/dsh-uumit-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@mrrisega/dsh-remote",
+    "source": "https://registry.npmjs.org/@mrrisega%2Fdsh-remote",
+    "fetched_at": "2026-12-13T18:09:10.311274+00:00",
+    "ok": true,
+    "dist_tags": {
+      "beta": "0.8.2-beta.3",
+      "latest": "0.8.3"
+    },
+    "versions": {
+      "beta": {
+        "version": "0.8.2-beta.3",
+        "published_at": "2026-11-14T16:31:02.199Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/mrRisega/dsh-remote.git",
+          "type": "git"
+        }
+      },
+      "latest": {
+        "version": "0.8.3",
+        "published_at": "2026-12-02T14:26:26.524Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/mrRisega/dsh-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote-web",
+    "source": "https://registry.npmjs.org/dsh-remote-web",
+    "fetched_at": "2026-12-13T18:09:10.311411+00:00",
+    "ok": true,
+    "dist_tags": {
+      "beta": "0.8.2-beta.3",
+      "latest": "0.8.3"
+    },
+    "versions": {
+      "beta": {
+        "version": "0.8.2-beta.3",
+        "published_at": "2026-11-14T16:29:50.390Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/mrRisega/dsh-remote.git",
+          "type": "git",
+          "directory": "packages/dsh-remote-web"
+        }
+      },
+      "latest": {
+        "version": "0.8.3",
+        "published_at": "2026-12-02T14:26:07.228Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/mrRisega/dsh-remote.git",
+          "type": "git",
+          "directory": "packages/dsh-remote-web"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote-web-gateway",
+    "source": "https://registry.npmjs.org/dsh-remote-web-gateway",
+    "fetched_at": "2026-12-13T18:09:10.311515+00:00",
+    "ok": true,
+    "dist_tags": {
+      "rc": "0.2.0-rc.2",
+      "latest": "0.2.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.2.2",
+        "published_at": "2026-08-28T10:31:45.315Z",
+        "deprecated": null,
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com/summer1238/dsh-remote-web-gateway.git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-mobile-plugin",
+    "source": "https://registry.npmjs.org/dsh-mobile-plugin",
+    "fetched_at": "2026-12-13T18:09:10.746343+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.5.185"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.5.185",
+        "published_at": "2026-12-13T16:47:31.121Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/WNLUO/dsh-mobile-plugin.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-plugin-mobile-gateway",
+    "source": "https://registry.npmjs.org/dsh-plugin-mobile-gateway",
+    "fetched_at": "2026-12-13T18:09:10.756159+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.13.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.13.0",
+        "published_at": "2026-12-13T12:27:15.397Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/Clarklevis1995/dsh-plugin-mobile-gateway.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-relay",
+    "source": "https://registry.npmjs.org/dsh-relay",
+    "fetched_at": "2026-12-13T18:09:10.758929+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.5.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.5.0",
+        "published_at": "2026-11-26T10:28:16.016Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/sorsama/deepseek-harness-relay.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote-plugin",
+    "source": "https://registry.npmjs.org/dsh-remote-plugin",
+    "fetched_at": "2026-12-13T18:09:10.766177+00:00",
+    "ok": true,
+    "dist_tags": {
+      "next": "0.8.0-rc.2",
+      "latest": "0.9.3"
+    },
+    "versions": {
+      "next": {
+        "version": "0.8.0-rc.2",
+        "published_at": "2026-10-16T06:52:38.941Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/Blank-not-black/dsh-Remote.git",
+          "type": "git",
+          "directory": "packages/plugin"
+        }
+      },
+      "latest": {
+        "version": "0.9.3",
+        "published_at": "2026-12-10T04:18:01.772Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/Blank-not-black/dsh-Remote.git",
+          "type": "git",
+          "directory": "packages/plugin"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-deeppilot",
+    "source": "https://registry.npmjs.org/dsh-deeppilot",
+    "fetched_at": "2026-12-13T18:09:10.832172+00:00",
+    "ok": true,
+    "dist_tags": {
+      "alpha": "0.10.0-alpha.2",
+      "latest": "0.10.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.10.0",
+        "published_at": "2026-12-13T10:08:28.721Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/Mars-Sea/dsh-deeppilot.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-console-hm",
+    "source": "https://registry.npmjs.org/dsh-console-hm",
+    "fetched_at": "2026-12-13T18:09:10.835967+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.8.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.8.2",
+        "published_at": "2026-12-06T19:41:55.254Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/ChenJun25/dsh-console-hm.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-in-hand",
+    "source": "https://registry.npmjs.org/dsh-in-hand",
+    "fetched_at": "2026-12-13T18:09:10.944036+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "1.10.4"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.10.4",
+        "published_at": "2026-12-04T03:12:27.723Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/dingchenhui0618-arch/dsh-in-hand.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@restregular/dsh-pocket",
+    "source": "https://registry.npmjs.org/@restregular%2Fdsh-pocket",
+    "fetched_at": "2026-12-13T18:09:11.074613+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.24.3"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.24.3",
+        "published_at": "2026-12-04T19:09:04.480Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/RestRegular/dsh-pocket.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-mini-remote",
+    "source": "https://registry.npmjs.org/dsh-mini-remote",
+    "fetched_at": "2026-12-13T18:09:11.078410+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.2.7"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.2.7",
+        "published_at": "2026-11-02T14:12:35.138Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/xingzhen199186/dsh-mini-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-everywhere",
+    "source": "https://registry.npmjs.org/dsh-everywhere",
+    "fetched_at": "2026-12-13T18:09:11.092303+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.1.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.2",
+        "published_at": "2026-12-11T13:52:01.268Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/xingzhen199186/dsh-everywhere.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@dsh-remote/plugin",
+    "source": "https://registry.npmjs.org/@dsh-remote%2Fplugin",
+    "fetched_at": "2026-12-13T18:09:11.136043+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.6.3",
+      "next": "0.6.3"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.6.3",
+        "published_at": "2026-11-27T15:56:12.967Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/dsh-remote/plugin.git",
+          "type": "git"
+        }
+      },
+      "next": {
+        "version": "0.6.3",
+        "published_at": "2026-11-27T15:56:12.967Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/dsh-remote/plugin.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@game25011/dsh-remote-access",
+    "source": "https://registry.npmjs.org/@game25011%2Fdsh-remote-access",
+    "fetched_at": "2026-12-13T18:09:11.155126+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.4.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.4.2",
+        "published_at": "2026-11-16T16:06:58.871Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/game25011/dsh-remote-access.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote-mobile",
+    "source": "https://registry.npmjs.org/dsh-remote-mobile",
+    "fetched_at": "2026-12-13T18:09:11.195028+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "1.12.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.12.0",
+        "published_at": "2026-12-09T07:07:31.621Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/IceApriler/dsh-remote-mobile.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-gateway",
+    "source": "https://registry.npmjs.org/dsh-gateway",
+    "fetched_at": "2026-12-13T18:09:11.205320+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "1.7.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.7.0",
+        "published_at": "2026-08-29T01:18:49.260Z",
+        "deprecated": null,
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com/clarknu/dsh-gateway.git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@goodandready/dsh-lanmode",
+    "source": "https://registry.npmjs.org/@goodandready%2Fdsh-lanmode",
+    "fetched_at": "2026-12-13T18:09:11.215856+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.8.64"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.8.64",
+        "published_at": "2026-12-12T17:28:14.527Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/GooDAnDReaDY/dsh-lanmode.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-web-startup-auth",
+    "source": "https://registry.npmjs.org/dsh-web-startup-auth",
+    "fetched_at": "2026-12-13T18:09:11.328217+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.1.18"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.18",
+        "published_at": "2026-12-12T17:05:43.847Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/GDWhisper/dsh-web-startup-auth.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-auth-gateway",
+    "source": "https://registry.npmjs.org/dsh-auth-gateway",
+    "fetched_at": "2026-12-13T18:09:11.400413+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.10.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.10.0",
+        "published_at": "2026-12-09T06:31:34.130Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/xbzbing/dsh-auth-gateway.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-login",
+    "source": "https://registry.npmjs.org/dsh-login",
+    "fetched_at": "2026-12-13T18:09:11.424163+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.1.1"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.1",
+        "published_at": "2026-08-18T07:11:32.149Z",
+        "deprecated": null,
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com/ravenli059/dsh-login.git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@xgone/dsh-remote",
+    "source": "https://registry.npmjs.org/@xgone%2Fdsh-remote",
+    "fetched_at": "2026-12-13T18:09:11.481105+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.4.4",
+      "next": "0.4.4"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.4.4",
+        "published_at": "2026-11-29T12:25:53.556Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/xgone/dsh-remote.git",
+          "type": "git"
+        }
+      },
+      "next": {
+        "version": "0.4.4",
+        "published_at": "2026-11-29T12:25:53.556Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/xgone/dsh-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-passwords",
+    "source": "https://registry.npmjs.org/dsh-passwords",
+    "fetched_at": "2026-12-13T18:09:11.606927+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "2.7.8"
+    },
+    "versions": {
+      "latest": {
+        "version": "2.7.8",
+        "published_at": "2026-10-09T19:56:52.231Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/slywalker2006/dsh-passwords.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-session-hub",
+    "source": "https://registry.npmjs.org/dsh-session-hub",
+    "fetched_at": "2026-12-13T18:09:11.608659+00:00",
+    "ok": true,
+    "dist_tags": {
+      "alpha": "0.1.0-alpha.3",
+      "latest": "0.1.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.0",
+        "published_at": "2026-08-15T08:32:55.564Z",
+        "deprecated": null,
+        "repository": {
+          "type": "git",
+          "url": "git+https://github.com/Asaiuta/dsh-session-hub.git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@linyanzhi/dsh-mesh",
+    "source": "https://registry.npmjs.org/@linyanzhi%2Fdsh-mesh",
+    "fetched_at": "2026-12-13T18:09:11.636968+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.3.57"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.3.57",
+        "published_at": "2026-11-24T06:18:48.991Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/LinYanZhi/dsh-mesh.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-cindy-host",
+    "source": "https://registry.npmjs.org/dsh-cindy-host",
+    "fetched_at": "2026-12-13T18:09:11.688452+00:00",
+    "ok": true,
+    "dist_tags": {
+      "release-verify-0-1-49": "0.1.49",
+      "release-verify-0-1-50": "0.1.50",
+      "release-verify-0-1-51": "0.1.51",
+      "release-verify-0-1-52": "0.1.52",
+      "latest": "0.1.54"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.54",
+        "published_at": "2026-12-13T08:34:45.044Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/chanyuenpang/dsh-cindy-host.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@nevermindzzt/dsh-manager-plugin",
+    "source": "https://registry.npmjs.org/@nevermindzzt%2Fdsh-manager-plugin",
+    "fetched_at": "2026-12-13T18:09:11.723012+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.5.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.5.0",
+        "published_at": "2026-12-13T08:26:27.545Z",
+        "deprecated": null,
+        "repository": null
+      }
+    }
+  },
+  {
+    "package": "@ddtcorex/dsh-maestro-remote",
+    "source": "https://registry.npmjs.org/@ddtcorex%2Fdsh-maestro-remote",
+    "fetched_at": "2026-12-13T18:09:11.799682+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.6.3"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.6.3",
+        "published_at": "2026-11-29T13:53:47.679Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/ddtcorex/dsh-maestro-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@jia-tools/dsh-remote-web-ui",
+    "source": "https://registry.npmjs.org/@jia-tools%2Fdsh-remote-web-ui",
+    "fetched_at": "2026-12-13T18:09:11.816709+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "1.2.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.2.0",
+        "published_at": "2026-12-11T04:42:40.830Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/majia007/dsh-remote-web-ui.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote",
+    "source": "https://registry.npmjs.org/dsh-remote",
+    "fetched_at": "2026-12-13T18:09:11.838536+00:00",
+    "ok": true,
+    "dist_tags": {
+      "windows-remote": "0.6.8",
+      "fix-upload": "0.8.10",
+      "latest": "1.6.8"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.6.8",
+        "published_at": "2026-12-09T19:36:06.267Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/flymysql/dsh-remote.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@zhangfengshun/dsh-remote-ssh",
+    "source": "https://registry.npmjs.org/@zhangfengshun%2Fdsh-remote-ssh",
+    "fetched_at": "2026-12-13T18:09:12.019139+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "2.4.57"
+    },
+    "versions": {
+      "latest": {
+        "version": "2.4.57",
+        "published_at": "2026-12-13T06:17:07.274Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/ZhangFengshun/dsh-remote-ssh.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-remote-explorer",
+    "source": "https://registry.npmjs.org/dsh-remote-explorer",
+    "fetched_at": "2026-12-13T18:09:12.039261+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.9.0"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.9.0",
+        "published_at": "2026-12-13T04:07:36.644Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/btsd321/dsh-remote-explorer.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-phone",
+    "source": "https://registry.npmjs.org/dsh-phone",
+    "fetched_at": "2026-12-13T18:09:12.048603+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.1.7"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.1.7",
+        "published_at": "2026-12-13T03:14:12.739Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/opentandem/dsh-phone.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "dsh-palm-plugin",
+    "source": "https://registry.npmjs.org/dsh-palm-plugin",
+    "fetched_at": "2026-12-13T18:09:12.053741+00:00",
+    "ok": false,
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "package": "dsh-plugin-remote-access",
+    "source": "https://registry.npmjs.org/dsh-plugin-remote-access",
+    "fetched_at": "2026-12-13T18:09:12.210632+00:00",
+    "ok": true,
+    "dist_tags": {
+      "latest": "1.6.2"
+    },
+    "versions": {
+      "latest": {
+        "version": "1.6.2",
+        "published_at": "2026-11-13T02:25:39.094Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/Mzy123l/dsh-plugin-remote-access.git",
+          "type": "git"
+        }
+      }
+    }
+  },
+  {
+    "package": "@islibaodong/dsh-login",
+    "source": "https://registry.npmjs.org/@islibaodong%2Fdsh-login",
+    "ok": true,
+    "dist_tags": {
+      "latest": "0.3.26"
+    },
+    "versions": {
+      "latest": {
+        "version": "0.3.26",
+        "published_at": "2026-12-12T04:55:18.618Z",
+        "deprecated": null,
+        "repository": {
+          "url": "git+https://github.com/islibaodong/dsh-login.git",
+          "type": "git"
+        }
+      }
+    }
+  }
+]
